@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Physics tests</title>
+<link rel="icon" href="data:,">
+<script type="module">
+  import { runPart, PARTS } from './theory.js';
+  window.parts = PARTS;
+  window.progress = [];
+  const part = new URLSearchParams(location.search).get('part') || 'theory';
+  const t0 = performance.now();
+  runPart(part, (name) => window.progress.push(`${((performance.now() - t0) / 1000).toFixed(1)}s ${name}`))
+    .then((r) => { window.result = r; }, (e) => { window.result = { crash: String(e.stack || e) }; });
+</script>

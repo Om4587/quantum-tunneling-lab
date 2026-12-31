@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Through the Wall: quantum tunneling in simple words</title>
+<meta name="description" content="Every theory inside the Quantum Tunneling Lab, explained step by step in simple words, with drawings calculated by the lab itself.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="book.css">
+<script>
+addEventListener('error', (e) => { window.trouble = e.message + ' ' + (e.filename || '') + ':' + e.lineno; });
+addEventListener('unhandledrejection', (e) => { window.trouble = String(e.reason && e.reason.stack || e.reason); });
+</script>
+</head>
+<body>
+
+<section class="page cover" aria-label="Cover">
+  <img src="pictures/cover.jpg" alt="An electron wave meets a glass wall. A large red cloud bounces back and a smaller blue cloud appears behind the wall.">
+  <div class="title">
+    <h1>Through<br>the Wall</h1>
+    <p class="sub">Quantum tunneling in simple words</p>
+  </div>
+  <p class="note">Every theory inside your Quantum Tunneling Lab, explained step by step. The pictures and drawings come from the lab itself.</p>
+</section>
+
+<section class="page big" id="contents">
+  <h2>What is inside</h2>
+  <p>Read part 1 first. After that you can jump to any chapter. Each one gives the idea in one sentence, explains it, shows it in a drawing and ends with something to try in the lab. New words are explained in the margin, and again in the word list at the end.</p>
+  <div class="toc" id="toc"></div>
+  <h3 style="font-size:11.5pt;margin-top:6mm">The colors always mean the same</h3>
+  <p class="key"><span style="--c:var(--through)">moves on, gets through</span><span style="--c:var(--back)">comes back</span><span style="--c:var(--energy)">energy</span><span style="--c:var(--wall)">the wall</span></p>
+</section>
+
+<section class="page big tight" id="story">
+  <h2>The whole story on one page</h2>
+  <p class="lead">Throw a ball at a wall that is too high, and it always comes back. Fire an electron at a wall that is too high for it, and sometimes it turns up on the other side.</p>
+  <figure data-fig="ball" data-alt="Left: a ball rolls up a hill, stops and comes back. Right: a wave fades inside the same hill and a small wave comes out behind it."></figure>
+  <p>The electron did not climb over, and it did not break the wall. This is called <b>quantum tunneling</b>. It sounds like magic, but it follows from a few simple ideas, one after the other:</p>
+  <ol class="steps">
+    <li><span>Small things move as waves. <span style="color:var(--faint)">(<a data-ch="wave" data-cap></a>)</span></span></li>
+    <li><span>Where the wave is big, you are likely to find the particle. Where it is small, you probably will not. <span style="color:var(--faint)">(<a data-ch="chance" data-cap></a>)</span></span></li>
+    <li><span>A wave does not stop dead at a wall. Inside the wall it fades away. <span style="color:var(--faint)">(<a data-ch="tunnel" data-cap></a>)</span></span></li>
+    <li><span>If the wall is thin, a little of the wave is left on the far side.</span></li>
+    <li><span>So there is a small chance of finding the particle there. That is tunneling.</span></li>
+    <li><span>Make the wall thicker or higher, or the particle heavier, and the chance falls very fast. That is why you will never walk through your front door, while electrons do such things all the time.</span></li>
+  </ol>
+  <h3 style="font-size:13pt;margin:4mm 0 2.6mm">You meet tunneling every day</h3>
+  <div class="facts">
+    <p><b>Sunlight</b>In the Sun, hydrogen nuclei push each other away too strongly to touch. They tunnel through that push, join together, and the energy they set free becomes sunlight.</p>
+    <p><b>Phones, USB sticks, SSDs</b>When you save a photo, electrons tunnel through a very thin insulating layer and stay trapped behind it. That is how the photo is stored.</p>
+    <p><b>Radioactivity</b>Uranium slowly falls apart because small pieces of its nucleus tunnel out. The heat from this helps to keep the inside of the Earth hot.</p>
+    <p><b>Pictures of atoms</b>A needle feels the electrons that tunnel out of a surface. That is how a microscope can show single atoms (<a data-ch="needle"></a>).</p>
+    <p><b>Living cells</b>In some reactions in your body, hydrogen moves from one molecule to another by tunneling. This makes them faster.</p>
+    <p><b>Quantum computers</b>The 2025 Nobel Prize in Physics went to John Clarke, Michel Devoret and John Martinis, who showed tunneling in an electric circuit you can hold in your hand.</p>
+  </div>
+</section>
+
+<section class="page ch" id="wave" data-part="What is an electron?" data-short="matter waves">
+  <header class="head"><span class="n"></span><h2>Every particle is also a wave</h2><p class="theory">Matter waves. Louis de Broglie, 1924</p></header>
+  <p class="lead">Everything that moves has a wavelength. For light, tiny things such as electrons, it is long enough to matter.</p>
+  <figure data-fig="waves" data-alt="Three waves drawn to scale: a slow electron has a long wave, a fast one a short wave. A row of copper atoms shows the size."><figcaption>Electron waves at three energies. A faster electron has a shorter wave. The atoms below show how small all this is.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Drop a stone into a pond and ripples run outwards. The distance from one crest to the next is the <b>wavelength</b>. In 1924 Louis de Broglie made a bold suggestion: a moving electron has a wavelength too. Three years later, experiments proved him right. Electrons sent at a crystal came off in the same kind of pattern that waves make.</p>
+      <p>The heavier something is and the faster it moves, the shorter its wave. An electron with 4 eV of energy flies at about <span data-is="speed-4eV">1,190 kilometers</span> per second, and its wavelength is <span data-is="wavelength-4eV">0.61 nanometers</span>. That is about as wide as two or three atoms. So whenever an electron meets something the size of atoms, it behaves like a wave.</p>
+      <p>A cricket ball has a wavelength as well, but it is ten billion billion times smaller than a proton. No wall will ever notice it. That is why balls bounce and electrons tunnel.</p>
+    </div>
+    <aside>
+      <p><b>Electron:</b> a tiny, light particle. Moving electrons are what we call electric current.</p>
+      <p><b>Nanometer (nm):</b> a millionth of a millimeter. An atom is 0.1 to 0.5 nm wide.</p>
+      <p><b>Electronvolt (eV):</b> a very small unit of energy. It is what one electron gains from one volt.</p>
+      <p><b>Proton:</b> a building block of the atom’s center, 1,836 times heavier than an electron.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><math><mi>λ</mi></math><span>wavelength</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><math><mi>h</mi></math><span>Planck’s constant, a fixed tiny number</span></div><div class="part op"><math><mo>÷</mo></math><span></span></div>
+      <div class="part op"><math><mo stretchy="false">(</mo></math><span></span></div><div class="part"><math><mi>m</mi></math><span>mass</span></div><div class="part op"><math><mo>×</mo></math><span></span></div><div class="part"><math><mi>v</mi></math><span>speed</span></div><div class="part op"><math><mo stretchy="false">)</mo></math><span></span></div>
+    </div>
+    <p class="words">Divide a fixed, tiny number by mass times speed. More mass or more speed means a shorter wave.</p>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd> for <b>Single barrier</b> and switch the coloring to <b>Phase</b>. One full round of colors is one wavelength. Now raise <b>Electron energy</b>: the bands of color get narrower.</p></div>
+</section>
+
+<section class="page ch" id="chance" data-part="What is an electron?" data-short="the probability rule">
+  <header class="head"><span class="n"></span><h2>The wave tells you the chance</h2><p class="theory">The probability rule. Max Born, 1926</p></header>
+  <p class="lead">Where the wave is big, you are likely to find the particle. Where it is zero, you never will.</p>
+  <div class="cols">
+    <div class="main">
+      <p>What is waving? Nothing you could touch. The wave, written <span class="m"><i>ψ</i></span> (the Greek letter psi), is a tool for working out chances. Take its size at some spot and square it. That is how likely you are to find the electron there.</p>
+      <p>You never catch half an electron. Each time you look, you find one whole electron in one place, and which place is pure chance. But repeat the experiment many times, and the dots slowly draw the shape of the wave.</p>
+      <figure data-fig="dots" data-alt="After 25 electrons the dots look random. After 2,500 they show the stripes of the wave."><figcaption>Each dot is one electron. A few dots look random. Thousands of them draw the wave.</figcaption></figure>
+      <p>So when the lab says 25.9 %, it means: send in 1,000 electrons, and about 259 will get through. It cannot tell you which ones. Nobody can. Even if you know the wave perfectly, you know only the chances.</p>
+      <p>A weather forecast also gives chances. But there, better data would make it more certain. Here it would not.</p>
+    </div>
+    <aside>
+      <p><b>Particle:</b> a very small piece of matter, such as an electron. It is always found whole.</p>
+      <p><b>To square</b> a number means to multiply it by itself. A wave twice as high gives a chance four times as big.</p>
+      <p><b>Where is the electron before you look?</b> The rule does not say. It only tells you what you will find when you look. <a data-ch="paths" data-cap></a> shows one possible picture of what happens in between.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><span class="m" style="font-size:16pt">chance</span><span>of finding the electron at this spot</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><math><msup><mrow><mo stretchy="false">|</mo><mi>ψ</mi><mo stretchy="false">|</mo></mrow><mn>2</mn></msup></math><span>size of the wave there, squared</span></div>
+    </div>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>The brightness of the glowing cloud is |ψ|². The big number, <b>chance of getting through</b>, is |ψ|² added up over everything behind the wall.</p></div>
+</section>
+
+<section class="page ch" id="interference" data-part="What is an electron?" data-short="interference">
+  <header class="head"><span class="n"></span><h2>Waves add up, and waves cancel</h2><p class="theory">Interference. Thomas Young, 1801, with light; Louis de Broglie, 1924, for matter</p></header>
+  <p class="lead">Two balls can never cancel each other. Two waves can, and this one fact explains half of the strange things in this booklet.</p>
+  <figure class="shot"><img src="pictures/slits.jpg" alt="A wave goes through two openings in a wall. Behind the wall it forms separate stripes."><figcaption>From the lab: one electron wave goes through two openings at once. Behind them it breaks up into stripes.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>At every point, the wave has a <b>size</b> and a <b>direction</b>, like the hand of a small clock. Where two waves meet, you add their hands. If the hands point the same way, you get a big wave. If they point opposite ways, you get nothing at all, although each wave alone would have given something.</p>
+      <p>The picture shows this. The electron’s wave passes through both openings. Behind the wall, the two parts meet. In some places they arrive in step and add up. In others they arrive out of step and cancel. So there are places where the electron never appears, although it could easily get there through either opening alone.</p>
+      <p>This works even if you send only one electron at a time. Its wave goes both ways, and it meets itself.</p>
+      <h3>Two rules for adding</h3>
+      <p>If you could find out afterwards which way the electron went, add the <b>chances</b>, as with coins or dice. If nothing in the world records which way it went, add the <b>waves</b> first and then square. The second rule is what makes quantum physics different. You will need it in <a data-ch="resonance"></a> and <a data-ch="twins"></a>.</p>
+    </div>
+    <aside>
+      <figure data-fig="hands" data-alt="Two clock hands in the same direction add up to a long hand. Two opposite hands cancel."></figure>
+      <p><b>Phase:</b> the direction of the clock hand. One full turn of the hand is one wavelength.</p>
+      <p><b>Interference:</b> the name for waves adding up or canceling where they meet.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>9</kbd> for <b>Draw your own</b> and choose <b>Two slits</b>. Then paint one of the two openings shut and watch the stripes disappear.</p></div>
+</section>
+
+<section class="page ch" id="uncertainty" data-part="What is an electron?" data-short="uncertainty">
+  <header class="head"><span class="n"></span><h2>A wave cannot be pinned down</h2><p class="theory">Wave packets and the uncertainty principle. Werner Heisenberg, 1927</p></header>
+  <p class="lead">A short wave has a clear place but a blurred speed. A long wave has a clear speed but a blurred place. You can never have both sharp.</p>
+  <figure data-fig="packets" data-alt="A short wave packet spreads quickly and contains many energies. A long one hardly spreads and contains few."><figcaption>Two electrons with the same average energy. The short packet contains many different energies (right), so it soon spreads out.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>A pure wave with one exact wavelength goes on for ever. It is everywhere, so it is nowhere in particular. To describe one electron in flight, you add many waves with slightly different wavelengths. In the middle they agree and make a big wave. Further out they cancel. The result is a <b>wave packet</b>: the glowing cloud you see flying in the lab.</p>
+      <p>There is a price. Different wavelengths mean different speeds. The tighter you squeeze the packet, the more different waves you need, and the wider the spread of speeds inside it. So a tight packet soon spreads out as it flies.</p>
+      <p>This has nothing to do with poor instruments. Every wave behaves like this, sound too: a long flute tone has a clear pitch, a short click has none.</p>
+      <p>For tunneling this matters: the fast part of a packet gets through a wall more easily than the slow part.</p>
+    </div>
+    <aside>
+      <p><b>Momentum:</b> mass times speed. It tells how hard it is to stop something.</p>
+      <p><b>Femtosecond (fs):</b> a millionth of a billionth of a second. In one femtosecond even light moves only 0.0003 millimeters.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><math><mrow><mi mathvariant="normal">Δ</mi><mi>x</mi></mrow></math><span>blur in place</span></div><div class="part op"><math><mo>×</mo></math><span></span></div>
+      <div class="part e"><math><mrow><mi mathvariant="normal">Δ</mi><mi>p</mi></mrow></math><span>blur in momentum</span></div><div class="part op"><math><mo>≥</mo></math><span></span></div>
+      <div class="part"><math><mrow><mi>ħ</mi><mo stretchy="false">/</mo><mn>2</mn></mrow></math><span>a fixed, tiny amount</span></div>
+    </div>
+    <p class="words">Make one blur smaller, and the other has to grow.</p>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd> and drag <b>Packet length</b> to its smallest value. The cloud spreads faster, and the chart <b>Transmission against energy</b> shows a much wider mix of energies.</p></div>
+</section>
+
+<section class="page ch" id="rule" data-part="What is an electron?" data-short="the Schrödinger equation">
+  <header class="head"><span class="n"></span><h2>One rule moves every wave</h2><p class="theory">The Schrödinger equation. Erwin Schrödinger, 1926</p></header>
+  <p class="lead">One equation says how the wave changes from each moment to the next. The whole lab is built around solving it.</p>
+  <div class="formula">
+    <div class="eq tall">
+      <div class="part t"><math><mrow><mi>i</mi><mi>ħ</mi><mfrac><mrow><mo>∂</mo><mi>ψ</mi></mrow><mrow><mo>∂</mo><mi>t</mi></mrow></mfrac></mrow></math><span>how the wave changes in the next moment</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part e"><math><mrow><mo>−</mo><mfrac><msup><mi>ħ</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>m</mi></mrow></mfrac><msup><mo>∇</mo><mn>2</mn></msup><mi>ψ</mi></mrow></math><span>energy of movement: how sharply the wave bends</span></div><div class="part op"><math><mo>+</mo></math><span></span></div>
+      <div class="part w"><math><mrow><mi>V</mi><mi>ψ</mi></mrow></math><span>energy of place: how high the hill is here</span></div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="main">
+      <p>Newton’s law tells a ball where to go next. Schrödinger’s equation does the same job for a wave. In words: at every point the wave’s clock hand (<a data-ch="interference"></a>) turns, and the more energy there is, the faster it turns.</p>
+      <p>The energy has two parts. <b>Energy of movement</b> shows in how sharply the wave bends: short ripples mean fast movement. <b>Energy of place</b> is the height of the ground, as for a ball on a hill.</p>
+      <p>The total stays the same. So when a wave climbs a hill, less is left for movement, and its ripples grow longer.</p>
+      <figure data-fig="hill" data-alt="A wave runs over a hill. On top of the hill its ripples are longer."><figcaption>On top of the hill the electron is slower, so its waves are longer.</figcaption></figure>
+      <p>Everything in this booklet comes out of this one rule. Nothing extra has to be added to make waves bounce, cancel or tunnel.</p>
+      <p>Two more facts are worth knowing. The total chance always stays 100 %, so an electron is never lost. And the rule works just as well backwards in time.</p>
+    </div>
+    <aside>
+      <p><b>Equation:</b> a sentence written in symbols. Left and right of the equals sign are the same.</p>
+      <p><b>V, the potential:</b> the height of the ground at each place, measured as energy. A wall is a place where V is high.</p>
+      <p><b>ħ</b> (say “h-bar”): Planck’s constant divided by 2π. It sets how small “small” is.</p>
+      <p><b>i:</b> a special number that turns a clock hand by a quarter turn. It is why the wave turns and does not simply grow or shrink.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>In any run with a single pulse, press <kbd>B</kbd> to send time backwards. The scattered pieces come together again and rebuild the wave you started with. <kbd>Space</kbd> pauses.</p></div>
+</section>
+
+<section class="page ch" id="tunnel" data-part="Through the wall" data-short="tunneling">
+  <header class="head"><span class="n"></span><h2>How a wave gets through a wall</h2><p class="theory">Quantum tunneling. Friedrich Hund, 1927; George Gamow, 1928</p></header>
+  <p class="lead">A wave does not stop dead at a wall. It fades inside, and if the wall is thin, some of it comes out on the other side.</p>
+  <figure data-fig="barrier" data-alt="A large wave comes in from the left, fades inside a thin wall, and a smaller wave with the same wavelength goes on to the right."><figcaption>The exact wave of a 4 eV electron at a wall of 5.5 eV that is 0.3 nm thick. The pale lines show the same wave at other moments.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Roll a ball at a hill that is too high, and it rolls back. A wave has to be smooth everywhere, so it cannot jump to zero at the front of the wall.</p>
+      <p>Inside the wall there is not enough energy for ripples. Instead, the wave <b>fades</b>. Every equal bit of wall takes away the same share of what is left, as dark glass does with light.</p>
+      <p>If the wall ends before the wave has faded away, the rest starts to ripple again. The new wave is smaller, but its wavelength is the same. So the electron has exactly the same energy as before.</p>
+      <p><b>Does it borrow energy?</b> You may read that the electron “borrows” energy to jump over the wall. It is a popular story, but there is no loan in the equation. The energy is the same at every moment.</p>
+    </div>
+    <aside>
+      <p><b>Barrier:</b> another word for the wall. It is any place where a particle would need more energy than it has. It need not be solid: an empty gap can be a barrier too (<a data-ch="needle"></a>).</p>
+      <p><b>Transmission:</b> the chance of getting through, written T.</p>
+      <p><b>Missing energy:</b> how much higher the wall is than the electron’s energy. Here it is 5.5 − 4 = 1.5 eV.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq tall">
+      <div class="part t"><math><mi>T</mi></math><span>chance of getting through</span></div><div class="part op"><math><mo>≈</mo></math><span></span></div>
+      <div class="part"><math><msup><mi>e</mi><mrow><mo>−</mo><mn>2</mn><mi>κ</mi><mi>d</mi></mrow></msup></math><span>shrinks again and again by the same factor</span></div>
+      <div class="part op" style="width:9mm"><math><mspace width="1em"></mspace></math><span></span></div>
+      <div class="part w"><math><mi>d</mi></math><span>thickness of the wall</span></div>
+      <div class="part w"><math><mrow><mi>κ</mi><mo>=</mo><mfrac><msqrt><mrow><mn>2</mn><mi>m</mi><mo stretchy="false">(</mo><mi>V</mi><mo>−</mo><mi>E</mi><mo stretchy="false">)</mo></mrow></msqrt><mi>ħ</mi></mfrac></mrow></math><span>how fast the wave fades: mass m, missing energy V − E</span></div>
+    </div>
+    <p class="words">The chance falls very fast with thickness. It falls faster for heavy particles and for high walls.</p>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd> and compare the big number with <b>exact theory</b> just below it. Then drag the wall in the first chart at the bottom to make it thicker, thinner or higher.</p></div>
+</section>
+
+<section class="page" id="tunnel2" data-part="Through the wall" data-cont="How a wave gets through a wall">
+  <div class="cols">
+    <div class="main">
+      <h3 style="font-size:15pt;margin-top:0;margin-bottom:2.4mm">Three things decide the chance</h3>
+      <p>Thickness, height and mass. The bars show what exact theory says for the lab’s starting setup: an electron with 4 eV and a wall of 5.5 eV that is 0.2 nm thick, about the size of one atom.</p>
+      <figure data-fig="chances" data-alt="Chance of getting through: 25.9 % at the start, 64.6 % for half the thickness, 5.2 % for double thickness, 15.7 % for a higher wall, 11.1 % for double mass."></figure>
+      <p>For large things the chance becomes hopeless. A proton is 1,836 times heavier than an electron. At the same wall, its chance is about 1 in 10⁴⁶. For you and your front door, the chance is not exactly zero either. But if you wrote it as 0.000…1, the zeros would not fit into all the books on Earth.</p>
+      <p><b>Too much energy can also bounce.</b> Give the electron a little more energy than the wall is high. A ball would now always pass. The wave still partly bounces back, because the edges of the wall disturb it.</p>
+      <h3 style="font-size:15pt;margin:5mm 0 1mm">The meeting, moment by moment</h3>
+      <figure data-fig="ridges" data-alt="A wave packet arrives from the left, forms sharp ripples at the wall, and splits into a large part that goes back and a small part that goes on."><figcaption>Time runs downwards. Each line shows how likely the electron is at each place. Blue parts move to the right, red parts move back.</figcaption></figure>
+    </div>
+    <aside>
+      <p style="margin-top:9mm"><b>10⁴⁶:</b> a one with 46 zeros. The small raised number counts the zeros.</p>
+      <p><b>10⁻³:</b> with a minus sign it counts the places after the decimal point: 10⁻³ is 0.001.</p>
+      <p style="margin-top:92mm"><b>Reading the picture.</b> At the top, one packet comes in from the left.</p>
+      <p>In the middle rows it meets the wall. The part that comes back crosses the part still arriving. They add and cancel, which makes the sharp ripples.</p>
+      <p>At the bottom, the wave has split in two: a large part on the left and a small one on the right.</p>
+      <p><b>The electron has not split.</b> If you look, you find the whole electron, either on the left or on the right.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd>, then try the buttons <b>Half the width</b>, <b>Double the mass</b> and <b>Energy just above the wall</b>. Each time, compare the simulation with the exact value.</p></div>
+</section>
+
+<section class="page ch" id="exact" data-part="Through the wall" data-short="transfer matrices, WKB">
+  <header class="head"><span class="n"></span><h2>Working out the exact chance</h2><p class="theory">Transfer matrices, and the WKB rule of thumb. Wentzel, Kramers and Brillouin, 1926</p></header>
+  <p class="lead">Cut the hill into thin slices. In each slice the answer is easy. Then join the slices together.</p>
+  <div class="cols">
+    <div class="main">
+      <figure data-fig="slices" data-alt="A bumpy hill is cut into thin flat steps. A wave comes in from the left and fades across it."></figure>
+      <p>Real walls are rarely neat boxes. So the lab cuts them into hundreds or thousands of thin slices and treats each one as a small flat step.</p>
+      <p>On a flat step there are only two cases. If the electron has enough energy, the wave ripples. If not, it fades. Where two slices meet, the wave must join smoothly, with the same height and slope.</p>
+      <p>So each slice turns two numbers, height and slope, into two new ones. A small table of four numbers does this job, called a <b>transfer matrix</b>. Multiply the tables of all slices, and you have the exact chance for any shape of wall.</p>
+      <h3>The rule of thumb</h3>
+      <p>For a quick answer, just add up how much the wave fades in each slice. This <b>WKB rule</b> explains why chances fall so steeply. But it ignores small reflections, so it can be wrong by a factor of two or three.</p>
+      <figure data-fig="rough" data-alt="The exact chance and the rule of thumb against energy. The exact curve has a sharp peak that the rule of thumb misses."><figcaption>The rule of thumb misses the sharp peak, a resonance (<a data-ch="resonance"></a>).</figcaption></figure>
+    </div>
+    <aside>
+      <p style="margin-top:2mm"><b>Matrix:</b> a table of numbers with its own rule for multiplying.</p>
+      <p><b>Slope:</b> how steeply a curve goes up or down at some point.</p>
+      <p><b>In chemistry:</b> many reactions have to cross an energy hill. A light nucleus such as hydrogen’s sometimes tunnels through it. The lab’s <b>Smooth hill</b> shows this case.</p>
+      <p><b>Two methods, one answer:</b> the moving picture in the lab does not use slices at all. When both methods agree, that is strong evidence that both are right (<a data-ch="tests"></a>).</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Go to <b>Exact theory</b>, choose <b>Shape it yourself</b> and drag the thirteen points. The exact curve and the rule of thumb follow while you drag.</p></div>
+</section>
+
+<section class="page ch" id="time" data-part="Through the wall" data-short="tunneling times">
+  <header class="head"><span class="n"></span><h2>How long does it take?</h2><p class="theory">Tunneling times and the Hartman effect. Thomas Hartman, 1962</p></header>
+  <p class="lead">It sounds like a simple question. But a wave has no start line and no finish line, so different clocks give different answers.</p>
+  <div class="cols">
+    <div class="main">
+      <p>A wave packet has a highest point, its peak. You can note when the peak should arrive and when a new peak comes out behind the wall. That gives the <b>delay of the peak</b>. You can also ask how much of the wave is inside the wall, compared with how much arrives each second. That gives the <b>time spent inside</b>. The lab shows both.</p>
+      <figure data-fig="delay" data-alt="With growing thickness the delay first grows and then stays at 0.27 femtoseconds, while the time for free flight keeps growing."><figcaption>Times for a 4 eV electron at a wall of 5.5 eV. Free flight takes longer and longer. The delay stops growing.</figcaption></figure>
+      <p>In 1962 Thomas Hartman found something strange. Make the wall thicker, and the delay grows at first. Then it stops. In this example it never gets longer than <span data-is="delay-max">0.27 femtoseconds</span>. Through a very thick wall, the peak would seem to travel faster than light.</p>
+      <p><b>Does this break Einstein’s speed limit?</b> No. The peak that comes out is not the same peak that went in, so nothing has raced across the wall. The delay tells how long the little bit of wave stored at the wall needs to leak away. In a thick wall that bit stops growing, and so does the delay. You cannot send a message faster than light this way.</p>
+      <p><b>Real clocks.</b> In 2020 a team in Toronto let very cold atoms tunnel through a wall made of light. Each atom carried a tiny magnetic hand that turned only inside the wall. It showed about 0.6 thousandths of a second. That wall was thousands of times thicker than an atom. <a data-ch="atto" data-cap></a> describes a clock for electrons.</p>
+    </div>
+    <aside>
+      <p><b>Attosecond (as):</b> a thousandth of a femtosecond. There are more attoseconds in one second than seconds since the universe began.</p>
+      <p><b>Free flight:</b> the time the electron would need for the same distance without a wall.</p>
+      <p><b>As a formula:</b> time spent inside = wave inside the wall ÷ wave arriving per second.</p>
+      <p><b>Why no single answer?</b> To time a runner, you stop the watch when the runner crosses the line. A wave crosses a line little by little. Each kind of clock answers a slightly different question.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Go to <b>Exact theory</b>, choose <b>Plain wall</b> and raise <b>Width</b>. Watch <b>Delay of the peak</b> in the table: it stops growing, while the time for free flight goes on rising.</p></div>
+</section>
+
+<section class="page ch" id="resonance" data-part="The experiments" data-short="resonance">
+  <header class="head"><span class="n"></span><h2>Two walls can be easier than one</h2><p class="theory">Resonant tunneling. Raphael Tsu, Leo Esaki and Leroy Chang, 1973 to 1974</p></header>
+  <p class="lead">Put a second wall behind the first, and you would expect less to get through. At one special energy, everything does.</p>
+  <figure data-fig="twowalls" data-alt="Chance against energy. One wall gives a slowly rising curve. Two walls give a sharp peak of 100 % at 1.2 eV and a broad one at 5 eV."><figcaption>The chance of getting through one wall (dashed) and through two such walls (blue). At 1.2 eV the two walls become fully open.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Between the two walls the wave runs to and fro. At most energies the returning waves are out of step and cancel. But when the gap fits the wave just right, every round trip adds to the last one. The wave in the gap grows, like a child on a swing who gets a push at just the right moment.</p>
+      <p>This strong wave leaks out on both sides. At the front it exactly cancels the wave that bounced off the first wall. Nothing comes back, so everything must go through.</p>
+      <p>In the lab’s starting setup, one wall alone lets <span data-is="one-wall">23 %</span> through at <span data-is="resonance-energy">1.20 eV</span>. Two of these walls let 100 % through. Miss that energy by 0.6 eV, and <span data-is="resonance-miss">8 %</span> is left. A real packet is a mix of energies, so <span data-is="resonance-packet">62 %</span> gets through.</p>
+      <p><b>Trapped, but not for ever.</b> The wave stays in the gap for about <span data-is="resonance-life">3.3 femtoseconds</span> before it leaks out. The longer it stays, the more exactly the energy has to fit.</p>
+    </div>
+    <aside>
+      <p><b>Resonance:</b> a big answer to a small push, if the push has the right rhythm.</p>
+      <p><b>Many walls make a band.</b> Six walls have five gaps. The one special energy splits into <span data-is="bands">5</span>, close together:</p>
+      <figure data-fig="band" data-alt="Five narrow peaks close together."></figure>
+      <p>A crystal is like millions of walls in a row. Its bands decide whether it carries electric current or not.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part e"><math><mi mathvariant="normal">Γ</mi></math><span>how far off the energy may be</span></div><div class="part op"><math><mo>×</mo></math><span></span></div>
+      <div class="part t"><math><mi>τ</mi></math><span>how long the wave stays in the gap</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><math><mi>ħ</mi></math><span>a fixed, tiny number</span></div>
+    </div>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>2</kbd> for <b>Resonant tunneling</b>. Choose <b>Steady beam: watch it fill</b> and see the wave build up between the walls. <b>Six barriers: energy bands</b> shows the five peaks.</p></div>
+</section>
+
+<section class="page ch" id="shaken" data-part="The experiments" data-short="photon-assisted tunneling">
+  <header class="head"><span class="n"></span><h2>A shaking wall trades energy in packets</h2><p class="theory">Photon-assisted tunneling. P. K. Tien and J. P. Gordon, 1963</p></header>
+  <p class="lead">If the wall shakes, an electron can take energy from it or give some away. But it can only do so in whole packets.</p>
+  <figure data-fig="sidebands" data-alt="Energies of the electrons behind the shaking wall: a large peak at 4 eV and smaller ones 1.6 eV apart on both sides."><figcaption>Energies behind a wall that shakes with 1.6 eV per packet. All electrons arrived with about 4 eV. The height is stretched to make the small peaks visible.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Light carries its energy in small packets called <b>photons</b>. The size of a packet depends only on how fast the light swings. A wall that shakes in the same rhythm hands out energy in the same packets.</p>
+      <p>In the lab the electron arrives with 4 eV, and one packet is worth 1.6 eV. Behind the wall you find electrons with 4, 5.6 and 7.2 eV, and also with 2.4 and 0.8 eV. In between there is almost nothing.</p>
+      <p><b>Why only whole packets?</b> In quantum physics, energy and rhythm are the same thing: more energy means that the clock hands turn faster (<a data-ch="rule"></a>). The shaking wall adds its own rhythm to the wave. Two rhythms together always make new ones: the old one plus one beat, minus one beat, and so on. New rhythms mean new energies.</p>
+      <p><b>Light can open a wall.</b> An electron that has picked up a packet has more energy, so for it the wall is less high than before. Shining light on a wall can therefore help electrons through.</p>
+    </div>
+    <aside>
+      <p><b>Photon:</b> the smallest packet of light. A photon of red light carries about 1.8 eV, one of blue light about 2.8 eV.</p>
+      <p><b>Frequency:</b> how many times per second something swings.</p>
+      <p><b>Radio works the same way.</b> A voice makes the steady radio wave stronger and weaker, and new frequencies appear on both sides of the old one.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><math><msub><mi>E</mi><mtext>after</mtext></msub></math><span>energy behind the wall</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part e"><math><msub><mi>E</mi><mtext>before</mtext></msub></math><span>energy on arrival</span></div><div class="part op"><math><mo>+</mo></math><span></span></div>
+      <div class="part"><math><mi>n</mi></math><span>a whole number: −1, 0, 1, 2 …</span></div><div class="part op"><math><mo>×</mo></math><span></span></div>
+      <div class="part w"><math><mrow><mi>h</mi><mi>f</mi></mrow></math><span>one packet: Planck’s constant times frequency</span></div>
+    </div>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>3</kbd> for <b>Shaken barrier</b>. The energy chart shows the steps. <b>Bigger photons</b> moves the peaks apart, and <b>Stop shaking</b> leaves only one.</p></div>
+</section>
+
+<section class="page ch" id="alpha" data-part="The experiments" data-short="alpha decay">
+  <header class="head"><span class="n"></span><h2>Why uranium is radioactive</h2><p class="theory">Alpha decay. George Gamow; Ronald Gurney and Edward Condon, 1928</p></header>
+  <p class="lead">A small piece of the nucleus knocks on its wall about 10<sup>21</sup> times per second. After billions of years, one knock succeeds.</p>
+  <figure data-fig="nucleus" data-alt="The wall around a uranium nucleus. It is 29 MeV high, while the alpha particle has only 4.3 MeV and must tunnel through 52 femtometers."><figcaption>The wall around the nucleus of uranium-238, seen from the side. The alpha particle has far too little energy to climb it.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>The <b>nucleus</b> is the tiny center of an atom. A strong force holds it together, but only over a very short distance. Further out, the electric force takes over and pushes its parts away. The two forces together make a wall around the nucleus.</p>
+      <p>Inside, two protons and two neutrons like to stick together as an <b>alpha particle</b>. In uranium-238 it has 4.3 MeV, but the wall is about 29 MeV high. It can never climb out. It can only tunnel.</p>
+      <p>In 1928 this solved an old puzzle. Uranium-238 lives for billions of years, polonium-212 for less than a millionth of a second. Yet the energies of their alpha particles differ only by a factor of two. How can such a small difference matter so much?</p>
+      <p>Because a little more energy helps twice. The wall above the particle becomes lower, and it also becomes thinner, since it slopes. And you saw in <a data-ch="tunnel"></a> how steeply the chance depends on both.</p>
+      <p>Gamow found this at the age of 24. It was the first sign that the new quantum rules also hold deep inside the nucleus.</p>
+    </div>
+    <aside>
+      <p><b>Neutron:</b> like a proton, but without electric charge.</p>
+      <p><b>MeV:</b> a million electronvolts. Forces inside a nucleus are that much stronger than those in the rest of the atom.</p>
+      <p><b>Femtometer (fm):</b> a millionth of a nanometer. A uranium nucleus is about 15 fm wide.</p>
+      <p><b>Radioactive</b> means that a nucleus can fall apart by itself. The flying pieces are the radiation. Alpha particles are stopped by a sheet of paper, but they are dangerous inside the body.</p>
+      <p><b>238</b> is the number of protons and neutrons in the nucleus together.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>5</kbd> for <b>Alpha decay</b> and watch a nucleus leak. The wall is lowered there, so it takes only 10⁻²⁰ seconds. <b>Raise the wall by 1 MeV</b> shows how sensitive it is.</p></div>
+</section>
+
+<section class="page" id="alpha2" data-part="The experiments" data-cont="Why uranium is radioactive">
+  <div class="cols">
+    <div class="main">
+      <h3 style="font-size:15pt;margin-top:0;margin-bottom:2.4mm">One formula, 24 powers of ten</h3>
+      <figure data-fig="halflives" data-alt="Half-life against energy for 17 nuclei. Measured values and the formula agree over 24 powers of ten."><figcaption>17 nuclei, from a third of a microsecond to 14 billion years.</figcaption></figure>
+      <p>The formula below describes all these nuclei, with one adjusted number: how big a nucleus is. Most results are right to within a factor of four. That sounds poor, but the half-lives themselves differ by a factor of 10²⁴. The worst case, uranium-235, comes out 70 times too short, because its alpha particle does not form so easily.</p>
+    </div>
+    <aside>
+      <p style="margin-top:9mm"><b>Uranium-238 in numbers</b></p>
+      <p><span data-is="uranium-knocks">8 × 10²⁰</span> knocks per second.</p>
+      <p>Chance per knock: <span data-is="uranium-chance">1.7 × 10⁻³⁹</span>.</p>
+      <p>The formula gives a half-life of <span data-is="uranium-years">16 billion years</span>. Measured: 4.5 billion years, about the age of the Earth. So about half of the uranium-238 that the Earth started with is still here.</p>
+    </aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><span class="m" style="font-size:16pt">half-life</span><span>time until half are gone</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><math><mn>0.69</mn></math><span>a fixed number</span></div><div class="part op"><math><mo>÷</mo></math><span></span></div><div class="part op"><math><mo stretchy="false">(</mo></math><span></span></div>
+      <div class="part e"><span class="m" style="font-size:16pt">knocks per second</span><span>how often it tries</span></div><div class="part op"><math><mo>×</mo></math><span></span></div>
+      <div class="part w"><span class="m" style="font-size:16pt">chance per knock</span><span>tunneling, by the rule of thumb</span></div><div class="part op"><math><mo stretchy="false">)</mo></math><span></span></div>
+    </div>
+  </div>
+  <h3 style="font-size:15pt;margin:5mm 0 2.4mm">What half-life means</h3>
+  <figure data-fig="halving" data-alt="Four boxes with 64 nuclei each. After every half-life, half of the remaining ones are gone: 64, 32, 16, 8."></figure>
+  <div class="cols">
+    <div class="main">
+      <p>A nucleus does not grow old. Its chance of falling apart today is the same as it was a billion years ago. You can never say when one particular nucleus will go. But of a large number, half will be gone after one half-life, and half of the rest after the next.</p>
+    </div>
+    <aside><p><b>Exponential decay</b> is the name for this pattern: in equal times, always the same share disappears.</p></aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>In <b>Exact theory</b>, open <b>Radioactive nuclei</b> and click on a nucleus in the chart. You see its wall, its knocks per second, its chance per knock and both half-lives.</p></div>
+</section>
+
+<section class="page ch" id="needle" data-part="The experiments" data-short="the tunneling microscope">
+  <header class="head"><span class="n"></span><h2>Seeing single atoms</h2><p class="theory">The scanning tunneling microscope. Gerd Binnig and Heinrich Rohrer, 1981</p></header>
+  <p class="lead">A needle hangs just above a metal. It never touches, but electrons tunnel across the gap, and their current feels every atom.</p>
+  <figure class="shot"><img src="pictures/tip.jpg" alt="An electron wave inside a sharp metal tip, close to a surface covered with rows of atoms."><figcaption>From the lab: an electron wave runs into the end of the needle. The bumps are the atoms of the surface.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Electrons move freely inside a metal, but leaving it costs energy, often about 4.5 eV. This is the <b>work function</b>. So the gap between needle and metal is a wall, even though it is empty.</p>
+      <p>Bring the needle to within about half a nanometer and add a small voltage. A small current starts to tunnel across. It is extremely sensitive: move the needle away by 0.1 nm, less than one atom, and the current drops to <span data-is="needle-drop">1/9</span>.</p>
+      <figure data-fig="needle" data-alt="The needle at four heights. The current falls from 100 to 11, 1.3 and 0.15."></figure>
+      <p>This has two happy results. Nearly all the current flows through the one atom that sticks out furthest, so the needle is as sharp as a single atom. And when the needle glides along the surface, the current rises over each atom and falls between them. Line by line, a computer turns this into a picture.</p>
+    </div>
+    <aside>
+      <p><b>Voltage:</b> the electric push that drives electrons from one side to the other.</p>
+      <p><b>Why not use light?</b> Light waves are more than a thousand times longer than an atom is wide, so single atoms slip through unseen.</p>
+      <p><b>The prize:</b> Binnig and Rohrer received the Nobel Prize in 1986, only five years after building their microscope.</p>
+      <p><b>Moving atoms:</b> the same needle can pull atoms across a surface, one by one. That is how the ring in <a data-ch="corral"></a> was made.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>4</kbd> for <b>Microscope tip</b> and choose <b>0.1 nm further away</b>. Then compare <b>Hover between two atoms</b> with the starting position.</p></div>
+</section>
+
+<section class="page ch" id="field" data-part="The experiments" data-short="field emission">
+  <header class="head"><span class="n"></span><h2>Pulling electrons out of cold metal</h2><p class="theory">Field emission. Ralph Fowler and Lothar Nordheim, 1928</p></header>
+  <p class="lead">A strong electric field does not knock the wall down. It tilts it, until the wall is thin enough to tunnel through.</p>
+  <figure data-fig="tilt" data-alt="The wall at a metal surface. Without a field it never ends. A field of 4 volts per nanometer turns it into a triangle, 10 volts per nanometer into a small one."><figcaption>The wall in front of a metal, without a field and with two strengths. The electron has to tunnel through the shaded part.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>An electron that wants to leave a metal faces a wall that never ends: all the empty space outside. If you heat the metal until it glows, some electrons get enough energy to jump over. That is how old television tubes worked.</p>
+      <p>But there is another way, without any heat. A strong electric field pulls at the electron and tilts the wall like a slide. What had no end becomes a thin triangle. The stronger the field, the thinner the triangle, and at some point electrons stream out of the cold metal.</p>
+      <p>The effect sets in suddenly, because the thickness of the wall counts so strongly. In the lab’s example, raising the field from 5 to 10 volts per nanometer makes the chance almost 300 times bigger.</p>
+      <h3>Where it is used</h3>
+      <p>The best electron microscopes get their fine beam from a very sharp needle in this way. Flash memory uses the same effect inside a chip. A high voltage tilts the wall of a thin insulating layer, and electrons tunnel into a small storage place. When the voltage is gone, the wall is thick again, and they stay there for years.</p>
+    </div>
+    <aside>
+      <p><b>Electric field:</b> how strongly the voltage changes from place to place. 1 V per nm is a billion volts per meter. Such fields are only possible at very sharp points or in very thin layers.</p>
+      <p><b>Why is the wall round at the top?</b> An electron just outside a metal pulls at the charges inside it. They pull back, as if the electron saw its own mirror image. This lowers the wall a little and rounds it off.</p>
+      <p><b>Chance per try</b> in the lab’s example:<br>5 V per nm: <span data-is="field-5">0.07 %</span><br>7 V per nm: <span data-is="field-7">2.0 %</span><br>10 V per nm: <span data-is="field-10">18.6 %</span></p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>In <b>Exact theory</b>, choose <b>Strong electric field</b> and raise <b>Electric field</b>. Watch the wall tilt and the big number jump.</p></div>
+</section>
+
+<section class="page ch" id="current" data-part="The experiments" data-short="tunnel current">
+  <header class="head"><span class="n"></span><h2>From chance to current</h2><p class="theory">Tunnel current. Raphael Tsu and Leo Esaki, 1973</p></header>
+  <p class="lead">One electron has a chance. A wire holds a crowd of electrons. Add up all their chances, and you get an electric current.</p>
+  <div class="cols">
+    <div class="main">
+      <p>In a real wire, electrons with many different energies wait in front of the wall. Take each energy in turn and multiply two numbers: how many electrons are ready, and their chance of getting through. Then add everything up, and subtract those that come the other way.</p>
+    </div>
+    <aside><p><b>Current:</b> how much electric charge flows per second. It is measured in amperes.</p></aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><span class="m" style="font-size:16pt">current</span><span>what flows in total</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><math><mo>∑</mo></math><span>add up all energies</span></div>
+      <div class="part e"><span class="m" style="font-size:16pt">electrons ready</span><span>at this energy</span></div><div class="part op"><math><mo>×</mo></math><span></span></div>
+      <div class="part w"><span class="m" style="font-size:16pt">chance</span><span>of getting through at this energy</span></div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="main">
+      <h3 style="margin-top:0">More push, less current</h3>
+      <p>Usually a higher voltage gives a higher current. With two walls in a row, the current first grows and then falls.</p>
+      <figure data-fig="falling" data-alt="Current through two walls against voltage. It grows up to 1.8 volts and then falls."></figure>
+    </div>
+    <aside>
+      <p style="margin-top:9mm"><b>Volt:</b> the unit of electric push. A small battery gives 1.5 volts.</p>
+      <p><b>Used in electronics:</b> a part whose current falls when the push grows can keep a circuit swinging. Such double walls make some of the fastest electronic oscillators that exist.</p>
+      <p><b>Fermi level:</b> in a metal, electrons fill all energies up to a certain level, like water in a glass. Those near the top are the ones that are ready.</p>
+    </aside>
+  </div>
+  <figure data-fig="fits" data-alt="Two walls under voltage. At 1.8 volts the special energy of the gap lies level with the waiting electrons. At 3 volts it has sunk below them."><figcaption>The two walls under voltage. Amber: the waiting electrons. Blue line: the special energy of the gap.</figcaption></figure>
+  <p style="margin:0">The reason is resonance (<a data-ch="resonance"></a>). The voltage tilts the walls and pulls down the special energy of the gap. At 1.8 volts it lies level with the waiting electrons, and they pour through. At 3 volts it has sunk below them. Nothing fits any more, and the current almost stops.</p>
+  <div class="lab"><b>Try it in the lab</b><p>In <b>Exact theory</b>, choose <b>Two walls</b> and drag <b>Voltage across it</b>. The small chart on the right shows the current rise and fall.</p></div>
+</section>
+
+<section class="page ch" id="atto" data-part="The experiments" data-short="the attoclock">
+  <header class="head"><span class="n"></span><h2>Timing an electron with a turning laser</h2><p class="theory">The attoclock. Ursula Keller’s group in Zurich, 2008</p></header>
+  <p class="lead">A laser can push in a direction that turns like the hand of a clock. Where the electron flies then tells you when it came out.</p>
+  <figure class="shot"><img src="pictures/atto.jpg" alt="An electron wave leaves an atom and is swept into a spiral by the turning laser field."><figcaption>From the lab: the electron has tunneled out of its atom, and the turning field sweeps it round in a spiral.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Light can be a very fast clock. Its electric force normally swings to and fro, but in specially prepared light it turns round and round instead. With the lab’s laser one turn takes <span data-is="laser-turn">2.7 femtoseconds</span>, so one degree on the dial is only <span data-is="laser-degree">7.4 attoseconds</span>.</p>
+      <p>The laser tilts the wall that holds the electron in its atom, just as in <a data-ch="field"></a>. At the strongest moment the electron tunnels out. The turning force drives it away, and its final direction shows when it left.</p>
+      <figure data-fig="dial" data-alt="A dial. With the atom's long-range pull the hand points to 8.5 degrees. Without it, to 1.3 degrees."></figure>
+      <p>In the lab’s simulation the hand is 8.5 degrees off. Is that the tunneling time? No. Switch off the long reach of the atom’s pull, and only 1.3 degrees remain. So most of the angle comes from the atom tugging at the electron behind the wall.</p>
+      <p>Real hydrogen agrees. In 2019 a team in Australia found that any delay from tunneling must be shorter than 1.8 attoseconds.</p>
+    </div>
+    <aside>
+      <p><b>Laser:</b> very pure and strong light, with all its waves in step.</p>
+      <p><b>Hydrogen:</b> the simplest atom, with one proton and one electron. That makes it the best test for a theory.</p>
+      <p><b>Reading the clock:</b> time = angle ÷ 360° × one turn of the light.</p>
+      <p><b>Still debated:</b> this clock shows no measurable delay, while the atoms of <a data-ch="time"></a> did spend time inside their wall. The two experiments ask different questions, and physicists still discuss what “the” tunneling time should mean.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>6</kbd> for <b>Attoclock</b>, let the pulse finish and read the hand in the last chart. Then choose <b>Switch off the long-range pull</b> and compare.</p></div>
+</section>
+
+<section class="page ch" id="swing" data-part="The experiments" data-short="double well, qubit">
+  <header class="head"><span class="n"></span><h2>An electron that swings between two places</h2><p class="theory">The double well. Friedrich Hund, 1927</p></header>
+  <p class="lead">An electron in one hollow drifts over to the next one, and back, for&nbsp;ever. Yet it never has enough energy to climb the ridge between them.</p>
+  <div class="row three" style="margin-bottom:5mm">
+    <figure style="margin:0"><img src="pictures/wells1.jpg" alt="The electron cloud fills the left hollow."><figcaption>At the start: left</figcaption></figure>
+    <figure style="margin:0"><img src="pictures/wells2.jpg" alt="The cloud fills both hollows equally."><figcaption>A quarter of a swing later: both</figcaption></figure>
+    <figure style="margin:0"><img src="pictures/wells3.jpg" alt="The cloud fills the right hollow."><figcaption>Half a swing: right</figcaption></figure>
+  </div>
+  <div class="cols">
+    <div class="main">
+      <p>Put an electron into the left of two hollows on a chip. The ridge in the middle is too high to climb. But the wave leaks through it, a little at a time, and each bit that arrives on the right adds to the last. After a while the whole electron is on the right. Then everything runs back. In the lab one full swing takes <span data-is="swing-time">19 picoseconds</span>.</p>
+      <p>Two equal pendulums joined by a weak spring do the same: the swinging moves from one to the other and back again.</p>
+      <h3>Why it swings</h3>
+      <p>Two special waves fill both hollows. In one, both sides move in step. In the other, they move against each other. Their energies differ by a tiny amount, so their clock hands turn at slightly different speeds. Added together, they help each other on one side and cancel on the other. As one gets ahead of the other, the sides swap.</p>
+    </div>
+    <aside>
+      <p><b>Picosecond (ps):</b> a thousand femtoseconds.</p>
+      <p><b>Hollow:</b> a place where the ground is low, so a particle likes to stay there. Physicists call it a well.</p>
+      <p><b>In nature:</b> the ammonia molecule has a nitrogen atom that swings through a flat triangle of three hydrogen atoms in just this way, 24 billion times per second. The first atomic clock used this rhythm.</p>
+    </aside>
+  </div>
+  <figure data-fig="twowaves" data-alt="Two waves, one in step and one against each other, add up to a wave on the left. Half a swing later they add up to a wave on the right." style="margin-top:2mm"></figure>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>7</kbd> for <b>Double well</b> and watch the number <b>in the right-hand well</b> go up and down. Then choose <b>Raise the ridge</b>: the swing gets slower.</p></div>
+</section>
+
+<section class="page" id="swing2" data-part="The experiments" data-cont="An electron that swings between two places">
+  <h3 style="font-size:15pt;margin:0 0 2.4mm">The rhythm of the swing</h3>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><span class="m" style="font-size:16pt">time for one swing</span><span>there and back</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><math><mi>h</mi></math><span>Planck’s constant</span></div><div class="part op"><math><mo>÷</mo></math><span></span></div>
+      <div class="part e"><math><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow></math><span>difference between the two energies</span></div>
+    </div>
+    <p class="words">A higher or wider ridge makes the two energies more alike. Then the swing gets slower.</p>
+  </div>
+  <div class="cols">
+    <div class="main">
+      <p>In the lab’s starting setup the two energies differ by only 0.2 thousandths of an electronvolt. Raise the ridge from 6 to 8 meV, and one swing takes <span data-is="swing-high">31 picoseconds</span> instead of 19.</p>
+      <h3 style="font-size:15pt;margin:6mm 0 2mm">A quantum bit</h3>
+      <p>Call the left hollow 0 and the right hollow 1. An ordinary bit in a computer is always one or the other. But stop the swing half-way, and this electron is an equal mix of both. It is a <b>quantum bit</b>, or <b>qubit</b>, the building block of a quantum computer.</p>
+      <p>To calculate, you start and stop the swing at the right moments and let several qubits influence each other. In the end you look, and each qubit gives a clear 0 or 1, with the chances you have prepared.</p>
+      <h3 style="font-size:15pt;margin:6mm 0 2mm">Two ways to stop the swing</h3>
+      <figure data-fig="swing" data-alt="With level hollows the chance of being on the right swings between 0 and 99 %. With tilted hollows it never exceeds 14 %."><figcaption>The chance of finding the electron on the right.</figcaption></figure>
+      <p><b>Tilt the ground.</b> If one hollow is lower, the two sides no longer match. In the lab, a small tilt lets at most <span data-is="swing-tilt">14 %</span> cross over.</p>
+      <p><b>Let the cloud push itself apart.</b> If the wave describes a crowd of cold atoms that push each other away, the full hollow is raised a little by the crowd in it. That acts like a tilt. If the push is strong enough, the crowd locks itself in on one side.</p>
+    </div>
+    <aside>
+      <p><b>meV:</b> a thousandth of an electronvolt. Do not mix it up with MeV, a million electronvolts.</p>
+      <p style="margin-top:22mm"><b>The Nobel Prize of 2025</b> was for tunneling in electric circuits. Many of today’s quantum computers use circuits of that kind as qubits.</p>
+      <p style="margin-top:44mm"><b>One electron does not push itself.</b> The setting <b>Self-repulsion</b> in the lab describes thousands of cold atoms that move as one wave. Their equation is Schrödinger’s with one extra term. It is named after Eugene Gross and Lev Pitaevskii, who wrote it down in 1961.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>7</kbd>, then choose <b>Tilt: the swing stalls</b>. Press <b>Reset</b> and choose <b>Repulsion: trapped by itself</b>.</p></div>
+</section>
+
+<section class="page ch" id="twins" data-part="The experiments" data-short="identical particles">
+  <header class="head"><span class="n"></span><h2>Twins that never leave together</h2><p class="theory">Identical particles. Wolfgang Pauli, 1925; tests with light, 1987, and with electrons, 2013</p></header>
+  <p class="lead">Two electrons are perfectly identical. That alone keeps them apart, even without any force between them.</p>
+  <figure data-fig="ways" data-alt="Four ways for two particles to meet a half-open wall: both go through, both bounce, or only one of them goes through."></figure>
+  <div class="cols">
+    <div class="main">
+      <p>Send two particles at a half-open wall, one from each side, at the same moment. Each has a 50 % chance of getting through. If they behaved like coins, they would end on opposite sides half the time.</p>
+      <p>Identical particles do not. There are two ways to end on opposite sides: both go through, or both bounce. Afterwards nobody can tell which of the two happened, because the particles look the same. So you must first add the two waves and only then square (<a data-ch="interference"></a>).</p>
+      <p>Here nature knows two families. For <b>bosons</b>, such as particles of light, the two waves cancel, so they always leave together. For <b>fermions</b>, such as electrons, swapping the two turns the wave upside down. Now the two waves help each other, and they always leave on opposite sides.</p>
+      <figure data-fig="shares" data-alt="Electrons leave on opposite sides in 99.4 % of cases, different particles in 50 %, light in 0.6 %."><figcaption>What the lab’s simulation finds. (The wall is exactly half-open for only one energy, so 0.6 % remains.)</figcaption></figure>
+      <p>This is the <b>Pauli principle</b> at work: no two electrons can be in the same state. Without it, all electrons would crowd into the lowest level of an atom, and there would be no chemistry.</p>
+    </div>
+    <aside>
+      <figure class="shot" style="margin-bottom:2mm"><img src="pictures/fermions.jpg" alt="The two clouds are at the top and the bottom."><span style="left:3%;top:44%">both<br>left</span><span style="right:3%;top:44%;text-align:right">both<br>right</span></figure>
+      <p><b>Electrons:</b> the corners “both left” and “both right” stay empty.</p>
+      <figure class="shot" style="margin:2mm 0"><img src="pictures/bosons.jpg" alt="The two clouds are at the left and the right."></figure>
+      <p><b>Bosons:</b> only these two corners are filled.</p>
+      <p>In these maps, one direction is the place of the first particle, the other the place of the second. The cross is the wall.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>8</kbd> for <b>Two electrons</b> and choose <b>Make the barrier 50:50</b>. Compare with <b>Try bosons</b>. With <b>Arrive at different times</b> the effect fades, because now you could tell them apart.</p></div>
+</section>
+
+<section class="page ch" id="corral" data-part="The experiments" data-short="the quantum corral">
+  <header class="head"><span class="n"></span><h2>Electron waves in a ring of atoms</h2><p class="theory">The quantum corral. Michael Crommie, Christopher Lutz and Donald Eigler, 1993</p></header>
+  <p class="lead">Electrons on a copper surface are like waves on a pond. Fence them in with atoms, and you can see their ripples.</p>
+  <figure class="shot"><img src="pictures/corral.jpg" alt="A ring of 48 iron atoms on copper. Inside it, the electron waves form circles."><figcaption>From the lab: 48 iron atoms on copper. The circles inside are standing electron waves.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>On one kind of copper surface, some electrons live only in the top layer. They move across it freely, like ripples on flat water, with a wavelength of <span data-is="corral-wave">3 nanometers</span>. When such a wave meets a stray atom, it bounces off in circles.</p>
+      <p>In 1993 three researchers at IBM used a tunneling microscope to push 48 iron atoms, one by one, into a ring. Inside it the waves run to and fro and form standing circles, like the surface of a cup of tea when you tap it. The microscope could see them.</p>
+      <figure data-fig="cut" data-alt="A cut through the ring. The density is highest in the center, 2.7 times that of bare copper."><figcaption>A cut through the middle of the ring. The height shows how much room there is for electrons, compared with bare copper. The crests are half a wavelength apart.</figcaption></figure>
+    </div>
+    <aside>
+      <p><b>Corral:</b> a fence that keeps horses together. This one keeps electrons together.</p>
+      <p><b>Standing wave:</b> two waves running in opposite directions. Together they swing up and down in one place, like a guitar string.</p>
+      <p><b>Density of states:</b> how much room there is for electrons at some place and energy. The current of the microscope follows it, so this is what the picture shows.</p>
+      <p><b>How big?</b> The ring is 14 nm across. About 5,000 of them would fit side by side across a human hair.</p>
+      <p><b>Effective mass:</b> inside a crystal, an electron moves as if it had a different mass. On this copper surface it seems to weigh only 0.38 times as much as usual, in the chip of <a data-ch="swing"></a> only 0.067 times.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Open <b>Atom microscope</b> and drag an atom out of the ring. The waves change at once. <b>The 1993 corral</b> brings the ring back, and <b>Open a gate</b> lets the waves out.</p></div>
+</section>
+
+<section class="page" id="corral2" data-part="The experiments" data-cont="Electron waves in a ring of atoms">
+  <h3 style="font-size:15pt;margin:0 0 2.4mm">Every atom answers every other atom</h3>
+  <div class="cols">
+    <div class="main">
+      <p>How does the lab work out this pattern? Each atom is hit by the wave from the needle, and also by the waves that come off all the other atoms. Then it sends out a circle of its own, which hits all the others again.</p>
+      <p>So every atom depends on every other. That gives 48 equations with 48 unknown numbers. The lab solves them in one go, and with that all the endless bouncing is included. After that, the wave is known everywhere.</p>
+    </div>
+    <aside><p><b>Scattering:</b> what happens when a wave hits a small thing and spreads out from it in all directions.</p><p>Eric Heller worked out this theory together with the IBM team in 1994. It fits the measured pictures very well.</p></aside>
+  </div>
+  <div class="formula">
+    <div class="eq">
+      <div class="part t"><span class="m" style="font-size:16pt">wave at a place</span><span>what we want to know</span></div><div class="part op"><math><mo>=</mo></math><span></span></div>
+      <div class="part"><span class="m" style="font-size:16pt">wave from the needle</span><span>spreads out in circles</span></div><div class="part op"><math><mo>+</mo></math><span></span></div>
+      <div class="part w"><span class="m" style="font-size:16pt">circles from 48 atoms</span><span>each one answers all the others</span></div>
+    </div>
+  </div>
+  <h3 style="font-size:15pt;margin:6mm 0 2.4mm">The mirage</h3>
+  <figure class="shot"><img src="pictures/mirage.jpg" alt="An ellipse of iron atoms on copper. Waves start at the needle on one side and gather again at a point on the other side."><span style="left:36%;top:66%">the needle</span><span style="left:49%;top:23%">the mirage</span><figcaption>From the lab: waves start at the needle, on one special point of an ellipse, and gather again at the other one.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>An ellipse, a stretched circle, has two special points. All waves that start at one of them meet again at the other, whichever way they went. Some buildings have a room with a ceiling of this shape. If you whisper at one point, a friend at the other point can hear you.</p>
+      <p>In 2000 the IBM team built such an ellipse of atoms. They put a magnetic cobalt atom at one point, and the needle found traces of a cobalt atom at the other point as well, where there was none. They called it a <b>quantum mirage</b>.</p>
+    </div>
+    <aside><p><b>Mirage:</b> something you see in a place where it is not, like water on a hot road.</p><p><b>Focus:</b> the name for each of the two special points.</p></aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>In <b>Atom microscope</b>, choose <b>Ellipse: tip at one focus</b>. The ripples start at once. Then click another place to move the tip there: away from the focus, the second spot is gone.</p></div>
+</section>
+
+<section class="page ch" id="paths" data-part="Other ways to look at a wave" data-short="pilot waves">
+  <header class="head"><span class="n"></span><h2>Following possible paths</h2><p class="theory">Pilot waves. Louis de Broglie, 1927; David Bohm, 1952</p></header>
+  <p class="lead">You can read the same equation in another way: the electron has a real path, and the wave carries it along as a river carries a leaf.</p>
+  <div class="cols">
+    <div class="main">
+      <figure data-fig="trails" data-alt="48 paths start on the left. The 12 that start at the front of the packet get through the wall, the other 36 turn back."><figcaption>48 possible paths of one electron. Time runs downwards. Each one follows the flow of the wave.</figcaption></figure>
+      <p>In most textbooks an electron has no path. There is only the wave, until you look. De Broglie and Bohm showed that a second reading gives exactly the same results. Here the electron is always at one definite place, and the wave tells it which way to go.</p>
+      <p>The lab drops more than a thousand points where the wave is strong and lets each one drift along. They always stay spread out exactly like the wave. Count those behind the wall, and you get the chance of tunneling once more: 12 of 48 is 25 %.</p>
+      <p><b>Who gets through?</b> It is the paths that started at the front of the packet. In such a drawing, paths never cross, so those behind cannot overtake. Many turn round before they even touch the wall, pushed back by the reflected wave.</p>
+      <p><b>Is this what really happens?</b> Nobody knows. Both readings predict the same result for every experiment, so no experiment has been able to choose between them.</p>
+    </div>
+    <aside>
+      <p style="margin-top:2mm"><b>Why the wiggles?</b> In front of the wall, arriving and returning waves cancel in some places. The paths hurry through these empty places and slow down in between.</p>
+      <p><b>How fast?</b> The speed of a path follows from how much the wave’s clock hand turns from one place to the next. The more it turns, the faster the path.</p>
+      <p><b>A second check:</b> counting paths and measuring the wave are two different calculations. In the lab they agree to within 0.2 %.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd>, then <kbd>T</kbd> to show the paths. Gold ones have made it through the wall.</p></div>
+</section>
+
+<section class="page ch" id="map" data-part="Other ways to look at a wave" data-short="the Wigner function">
+  <header class="head"><span class="n"></span><h2>Place and speed on one map</h2><p class="theory">The Wigner function. Eugene Wigner, 1932</p></header>
+  <p class="lead">One map shows where the electron is and how fast it moves. In places the map drops below zero, and that is the fingerprint of quantum physics.</p>
+  <figure data-fig="wigner" data-alt="A map with two blue clouds, one moving right behind the wall and one moving left in front of it. Between them are fine blue and red stripes."><figcaption>The electron of <a data-ch="tunnel"></a>, shortly after it met the wall. Left to right: place. Bottom to top: speed.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>For a ball you could draw a simple map: place from left to right, speed from bottom to top. The ball is one dot that wanders around on it. An electron cannot be a dot, because its place and speed are never both sharp (<a data-ch="uncertainty"></a>). In 1932 Eugene Wigner found the next best thing: a map with clouds.</p>
+      <p>Add up a column, and you get the chance of finding the electron at that place. Add up a row, and you get the chance of that speed. The upper cloud moves right: it got through. The lower one moves left: it bounced back.</p>
+      <p><b>The stripes.</b> Between the clouds there are fine stripes, blue above zero and red below zero. A chance below zero makes no sense for an ordinary object. If the electron were simply <i>either</i> here <i>or</i> there, the stripes would not exist. They show that it is still one single wave, in two places at once.</p>
+      <p><b>The other map.</b> The lab has a second map called <b>Momentum</b>. It leaves out the place and shows only the speed, sideways and forwards. The attoclock reads its hand on this map.</p>
+    </div>
+    <aside>
+      <p><b>Phase space:</b> the name for a map of place and momentum together. The lab uses this name for the chart.</p>
+      <p><b>Below zero is allowed</b> because nobody can measure place and speed together at one point. Every column and every row still adds up to a proper chance, zero or more.</p>
+      <p><b>Fragile stripes:</b> if the electron touches its surroundings, the stripes fade first. That is why large things never show them.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd> and click the tab <b>Phase space</b> above the last chart at the bottom. Watch the stripes appear while the wave splits. In 2-D there is also a tab <b>Momentum</b>.</p></div>
+</section>
+
+<section class="page ch" id="steps" data-part="How the computer does it" data-short="split steps, Fourier transform">
+  <header class="head"><span class="n"></span><h2>Small steps, two kinds of move</h2><p class="theory">The split-step method and the fast Fourier transform. James Cooley and John Tukey, 1965; Gilbert Strang, 1968</p></header>
+  <p class="lead">The full equation is hard. But it has two parts, and each part alone is easy. So the computer takes turns.</p>
+  <div class="cols">
+    <div class="main">
+      <p><a data-ch="rule" data-cap></a> said that two things turn the wave’s clock hands: the hill and the movement.</p>
+      <p><b>Only the hill:</b> at each point, turn the hand a little. The higher the ground, the further it turns. That is one small calculation per point.</p>
+      <p><b>Only the movement:</b> split the wave into pure waves. Each pure wave simply turns at its own steady speed. Then put them back together.</p>
+      <p>One step of the lab is half a hill turn, a full movement turn and another half hill turn. It covers 3.5 attoseconds. Then comes the next step, thousands of times. Because the order is balanced, the small errors almost cancel.</p>
+      <h3>Splitting a wave into pure waves</h3>
+      <figure data-fig="chord" data-alt="Seven pure waves of slightly different length add up to one wave packet."><figcaption>Seven pure waves, each without beginning or end. Their sum is a wave packet.</figcaption></figure>
+      <p>This is a <b>Fourier transform</b>. Any shape can be built from pure waves, just as a chord is made of single notes. A shortcut from 1965, the <b>fast Fourier transform</b>, makes it quick enough for moving pictures.</p>
+      <h3>Why a graphics card?</h3>
+      <p>Your graphics card has 2,048 small processors that work side by side. In the solid view the lab follows 4.2 million points, and it updates about 1.8 billion points per second.</p>
+    </div>
+    <aside>
+      <p style="margin-top:1mm"><b>One step in time</b></p>
+      <figure data-fig="loop" data-alt="Half a hill turn, a full movement turn, half a hill turn, next step."></figure>
+      <p><b>Grid:</b> the lab stores the wave only at many separate points, like the pixels of a photo. They must lie close enough together to catch every ripple.</p>
+      <p><b>How good is it?</b> A free wave in the lab agrees with the exact solution to within a few parts in 100,000.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Open <b>Accuracy</b> on the right and choose another <b>Grid</b>. Below it you can read how many million points are in use and how long one step is. The bottom line shows the speed.</p></div>
+</section>
+
+<section class="page ch" id="edges" data-part="How the computer does it" data-short="absorbing layers">
+  <header class="head"><span class="n"></span><h2>Edges that swallow waves</h2><p class="theory">Absorbing layers. David Manolopoulos, 2002</p></header>
+  <p class="lead">The real world has no edge, but the computer’s box does. So its edges must swallow waves without a splash.</p>
+  <figure data-fig="edges" data-alt="At a hard edge the wave bounces back. At a soft edge it is swallowed."><figcaption>The same wave at two kinds of edge. The hard edge throws it back. The soft edge, which the lab uses, swallows it.</figcaption></figure>
+  <div class="cols">
+    <div class="main">
+      <p>If the box simply ended, the wave would bounce off the edge, come back and spoil everything. So near the edges the lab has a soft layer that takes away a little of the wave at each step.</p>
+      <p>This has to be done with care. If the layer starts too suddenly, it acts like a wall and throws the wave back. If it is too weak, the wave gets through it and hits the edge behind.</p>
+      <p>In 2002 David Manolopoulos worked out a shape that does neither. It starts very gently and becomes extremely strong at the end. Less than 1 % of the wave comes back.</p>
+      <p>What the edge swallows is not forgotten. The lab keeps count and adds it to “got through” or “bounced back”, depending on the side. Everything together must always be 100 %. If it were not, something would be wrong. That is one of the checks in the next chapter.</p>
+      <h3>When there is no edge to swallow</h3>
+      <p>The double well needs no such layer. Its electron stays in the hollows and never reaches the edge of the box, so the swing can go on for as long as you like.</p>
+    </div>
+    <aside>
+      <p><b>Like a beach:</b> a wave that runs up a gentle beach dies out quietly. At a sea wall it bounces back. The soft layer is a very well-shaped beach.</p>
+      <p><b>Slow waves are hardest</b> to swallow, because long waves notice the change of ground more. The layer has to be at least about as thick as the longest wave.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Press <kbd>1</kbd> and watch the bottom line while a run goes on. The number after <b>probability</b> adds up everything: in front, inside, behind and swallowed. It stays at 1.0000, or extremely close to it.</p></div>
+</section>
+
+<section class="page ch" id="tests" data-part="How the computer does it" data-short="tests">
+  <header class="head"><span class="n"></span><h2>How we know it is right</h2><p class="theory">Testing a simulation against exact answers</p></header>
+  <p class="lead">A beautiful picture can still be wrong. So the lab is tested against answers that are known exactly.</p>
+  <div class="cols">
+    <div class="main">
+      <p>The simulation and the exact theory are two separate programs. The first moves a wave through time on the graphics card (<a data-ch="steps"></a>). The second multiplies slices or solves for the trapped energy directly (<a data-ch="exact"></a>), with no time and no picture. If two such different methods give the same number, they are very likely both right.</p>
+      <table>
+        <tr><th>What was tested</th><th class="num">Simulation</th><th class="num">Exact</th></tr>
+        <tr><td>Through a barrier in 3-D</td><td class="num">25.902 %</td><td class="num">25.904 %</td></tr>
+        <tr><td>Particle twice as heavy</td><td class="num">10.017 %</td><td class="num">10.013 %</td></tr>
+        <tr><td>Arriving at an angle</td><td class="num">23.11 %</td><td class="num">23.13 %</td></tr>
+        <tr><td>Two walls, tuned to the resonance</td><td class="num">61.3 %</td><td class="num">61.7 %</td></tr>
+        <tr><td>Life of a trapped particle</td><td class="num">24.586 fs</td><td class="num">24.590 fs</td></tr>
+        <tr><td>Time for one swing in a double well</td><td class="num">12.167 fs</td><td class="num">12.163 fs</td></tr>
+        <tr><td>Electrons on opposite sides</td><td class="num">99.4 %</td><td class="num">100 %</td></tr>
+        <tr><td>Particles you can tell apart</td><td class="num">50.00 %</td><td class="num">50 %</td></tr>
+      </table>
+      <p style="margin-top:4mm">These are 8 of the 71 physics tests. All of them pass. Some use other sizes and energies than the examples in this booklet, so the numbers differ from those in the chapters.</p>
+      <h3>What a failed test is good for</h3>
+      <p>An early version of the lab let only 48.8 % through two walls instead of 61.7 %. The picture looked perfect. But the test failed, and the reason turned up soon: the wave had started too close to the edge of its box, and the soft edge had swallowed part of it. Without the test, nobody would have noticed.</p>
+    </div>
+    <aside>
+      <p><b>What a test looks like:</b> run the simulation, calculate the exact value in another way, and compare. If they differ by more than a small limit, the test fails.</p>
+      <p><b>Three ways to one number:</b> for the starting wall, the chance of tunneling comes out the same from the moving wave, from the slices and from counting paths.</p>
+      <p><b>The controls are tested, too:</b> 111 more checks press the buttons, drag the sliders and look whether the right thing happens.</p>
+    </aside>
+  </div>
+  <div class="lab"><b>Try it in the lab</b><p>Click <b>Check the physics</b> at the bottom right. Your own computer then runs seven of these tests and shows both numbers side by side.</p></div>
+</section>
+
+<section class="page big" id="timeline" data-title="Who found it, and when">
+  <h2>Who found it, and when</h2>
+  <table class="time">
+    <tr><td>1924</td><td>Louis de Broglie</td><td>Everything that moves has a wavelength.</td></tr>
+    <tr><td>1925</td><td>Wolfgang Pauli</td><td>No two electrons can be in the same state.</td></tr>
+    <tr><td>1926</td><td>Erwin Schrödinger</td><td>The rule that moves every wave.</td></tr>
+    <tr><td>1926</td><td>Max Born</td><td>The wave gives the chance of finding the particle.</td></tr>
+    <tr><td>1926</td><td>Wentzel, Kramers and Brillouin</td><td>The rule of thumb for how much gets through a hill.</td></tr>
+    <tr><td>1927</td><td>Werner Heisenberg</td><td>Place and speed are never both sharp.</td></tr>
+    <tr><td>1927</td><td>Friedrich Hund</td><td>First to notice tunneling, in molecules with two hollows.</td></tr>
+    <tr><td>1928</td><td>George Gamow; Ronald Gurney and Edward Condon</td><td>Tunneling explains why some nuclei decay.</td></tr>
+    <tr><td>1928</td><td>Ralph Fowler and Lothar Nordheim</td><td>Strong electric fields pull electrons out of cold metal.</td></tr>
+    <tr><td>1932</td><td>Eugene Wigner</td><td>One map for place and speed.</td></tr>
+    <tr><td>1952</td><td>David Bohm</td><td>Definite paths, guided by the wave. De Broglie had the first idea in 1927.</td></tr>
+    <tr><td>1957</td><td>Leo Esaki</td><td>The tunnel diode, an electronic part built on tunneling. Nobel Prize 1973.</td></tr>
+    <tr><td>1961</td><td>Eugene Gross and Lev Pitaevskii</td><td>The equation for a crowd of cold atoms that moves as one wave.</td></tr>
+    <tr><td>1962</td><td>Thomas Hartman</td><td>In thick walls, the delay stops growing.</td></tr>
+    <tr><td>1963</td><td>P. K. Tien and J. P. Gordon</td><td>A shaking wall adds or takes whole packets of energy.</td></tr>
+    <tr><td>1965</td><td>James Cooley and John Tukey</td><td>The fast Fourier transform, which makes the lab quick enough.</td></tr>
+    <tr><td>1973</td><td>Raphael Tsu and Leo Esaki</td><td>The current through several walls in a row.</td></tr>
+    <tr><td>1981</td><td>Gerd Binnig and Heinrich Rohrer</td><td>The scanning tunneling microscope. Nobel Prize 1986.</td></tr>
+    <tr><td>1985</td><td>John Clarke, Michel Devoret and John Martinis</td><td>Tunneling in a whole electric circuit. Nobel Prize 2025.</td></tr>
+    <tr><td>1987</td><td>Chung Ki Hong, Zhe-Yu Ou and Leonard Mandel</td><td>Two identical particles of light always leave together.</td></tr>
+    <tr><td>1993</td><td>Michael Crommie, Christopher Lutz and Donald Eigler</td><td>The quantum corral of 48 iron atoms.</td></tr>
+    <tr><td>2000</td><td>Hari Manoharan, Lutz and Eigler</td><td>The quantum mirage in an ellipse of atoms.</td></tr>
+    <tr><td>2002</td><td>David Manolopoulos</td><td>Soft edges that swallow a wave without a splash.</td></tr>
+    <tr><td>2008</td><td>Ursula Keller’s group, Zurich</td><td>The attoclock.</td></tr>
+    <tr><td>2013</td><td>Gwendal Fève’s group, Paris</td><td>Two electrons from separate sources avoid each other.</td></tr>
+    <tr><td>2019</td><td>A team at Griffith University, Australia</td><td>In hydrogen, any tunneling delay is shorter than 1.8 attoseconds.</td></tr>
+    <tr><td>2020</td><td>Aephraim Steinberg’s group, Toronto</td><td>Cold atoms spend about 0.6 milliseconds inside a wall of light.</td></tr>
+  </table>
+</section>
+
+<section class="page big" id="formulas" data-title="All formulas on one page">
+  <h2>All formulas on one page</h2>
+  <table class="formulas">
+    <tr><th>Formula</th><th>In words</th><th>Chapter</th></tr>
+    <tr><td><math><mrow><mi>λ</mi><mo>=</mo><mi>h</mi><mo stretchy="false">/</mo><mo stretchy="false">(</mo><mi>m</mi><mi>v</mi><mo stretchy="false">)</mo></mrow></math></td><td>Heavier or faster means a shorter wave.</td><td data-chn="wave"></td></tr>
+    <tr><td><math><mrow><mtext>chance</mtext><mo>=</mo><msup><mrow><mo stretchy="false">|</mo><mi>ψ</mi><mo stretchy="false">|</mo></mrow><mn>2</mn></msup></mrow></math></td><td>Square the size of the wave, and you have the chance of finding the particle there.</td><td data-chn="chance"></td></tr>
+    <tr><td><math><mrow><mi mathvariant="normal">Δ</mi><mi>x</mi><mspace width="0.17em"></mspace><mi mathvariant="normal">Δ</mi><mi>p</mi><mo>≥</mo><mi>ħ</mi><mo stretchy="false">/</mo><mn>2</mn></mrow></math></td><td>A sharp place means a blurred momentum, and the other way round.</td><td data-chn="uncertainty"></td></tr>
+    <tr><td><math><mrow><mi>i</mi><mi>ħ</mi><mspace width="0.17em"></mspace><mfrac><mrow><mo>∂</mo><mi>ψ</mi></mrow><mrow><mo>∂</mo><mi>t</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><msup><mi>ħ</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>m</mi></mrow></mfrac><msup><mo>∇</mo><mn>2</mn></msup><mi>ψ</mi><mo>+</mo><mi>V</mi><mi>ψ</mi></mrow></math></td><td>How the wave changes depends on how sharply it bends and on the height of the ground.</td><td data-chn="rule"></td></tr>
+    <tr><td><math><mrow><mi>T</mi><mo>≈</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>2</mn><mi>κ</mi><mi>d</mi></mrow></msup><mo>,</mo><mspace width="0.5em"></mspace><mi>κ</mi><mo>=</mo><msqrt><mrow><mn>2</mn><mi>m</mi><mo stretchy="false">(</mo><mi>V</mi><mo>−</mo><mi>E</mi><mo stretchy="false">)</mo></mrow></msqrt><mo stretchy="false">/</mo><mi>ħ</mi></mrow></math></td><td>The chance of tunneling falls steeply with thickness, mass and missing energy.</td><td data-chn="tunnel"></td></tr>
+    <tr><td><math><mrow><mi>M</mi><mo>=</mo><msub><mi>M</mi><mi>n</mi></msub><mo>⋯</mo><msub><mi>M</mi><mn>2</mn></msub><msub><mi>M</mi><mn>1</mn></msub></mrow></math></td><td>The whole wall is the product of all its thin slices.</td><td data-chn="exact"></td></tr>
+    <tr><td><math><mrow><mi>T</mi><mo>≈</mo><mi>exp</mi><mo stretchy="false">(</mo><mo>−</mo><mn>2</mn><mo>∫</mo><mi>κ</mi><mspace width="0.17em"></mspace><mi>d</mi><mi>x</mi><mo stretchy="false">)</mo></mrow></math></td><td>The rule of thumb for a wall of any shape: add up the fading in every slice.</td><td data-chn="exact"></td></tr>
+    <tr><td><math><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><msub><mo>∫</mo><mtext>wall</mtext></msub><msup><mrow><mo stretchy="false">|</mo><mi>ψ</mi><mo stretchy="false">|</mo></mrow><mn>2</mn></msup><mi>d</mi><mi>x</mi></mrow><msub><mi>j</mi><mtext>in</mtext></msub></mfrac></mrow></math></td><td>Time spent inside: the wave in the wall, divided by the wave j arriving per second.</td><td data-chn="time"></td></tr>
+    <tr><td><math><mrow><mi mathvariant="normal">Γ</mi><mspace width="0.17em"></mspace><mi>τ</mi><mo>=</mo><mi>ħ</mi></mrow></math></td><td>The longer a wave stays trapped, the more exactly the energy must fit.</td><td data-chn="resonance"></td></tr>
+    <tr><td><math><mrow><msub><mi>E</mi><mtext>after</mtext></msub><mo>=</mo><msub><mi>E</mi><mtext>before</mtext></msub><mo>+</mo><mi>n</mi><mspace width="0.17em"></mspace><mi>h</mi><mi>f</mi></mrow></math></td><td>A shaking wall adds or takes whole packets of energy.</td><td data-chn="shaken"></td></tr>
+    <tr><td><math><mrow><msub><mi>t</mi><mrow><mn>1</mn><mo stretchy="false">/</mo><mn>2</mn></mrow></msub><mo>=</mo><mn>0.69</mn><mo stretchy="false">/</mo><mo stretchy="false">(</mo><mi>f</mi><mi>T</mi><mo stretchy="false">)</mo></mrow></math></td><td>Half-life: knock f times per second, with the chance T each time.</td><td data-chn="alpha"></td></tr>
+    <tr><td><math><mrow><mi>I</mi><mo>∝</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>2</mn><mi>κ</mi><mi>z</mi></mrow></msup></mrow></math></td><td>The microscope’s current falls to a ninth for every extra 0.1 nm.</td><td data-chn="needle"></td></tr>
+    <tr><td><math><mrow><mi>I</mi><mo>∝</mo><mo>∫</mo><mi>T</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">)</mo><mspace width="0.17em"></mspace><mi>S</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">)</mo><mspace width="0.17em"></mspace><mi>d</mi><mi>E</mi></mrow></math></td><td>Current: for each energy, chance T times supply S of electrons, all added up.</td><td data-chn="current"></td></tr>
+    <tr><td><math><mrow><mi>t</mi><mo>=</mo><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">/</mo><mn>360</mn><mi>°</mi><mo stretchy="false">)</mo><mspace width="0.17em"></mspace><mo>×</mo><msub><mi>t</mi><mtext>turn</mtext></msub></mrow></math></td><td>Attoclock: the angle θ of the hand, as a share of one full turn of the light.</td><td data-chn="atto"></td></tr>
+    <tr><td><math><mrow><mi>P</mi><mo>=</mo><mi>h</mi><mo stretchy="false">/</mo><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow></math></td><td>Time P for one swing: the smaller the energy difference, the slower the swing.</td><td data-chn="swing"></td></tr>
+    <tr><td><math><mrow><mi>ψ</mi><mo stretchy="false">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mi>ψ</mi><mo stretchy="false">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math></td><td>Swap two electrons, and their wave turns upside down.</td><td data-chn="twins"></td></tr>
+    <tr><td><math><mrow><mi mathvariant="bold-italic">v</mi><mo>=</mo><mfrac><mi>ħ</mi><mi>m</mi></mfrac><mspace width="0.17em"></mspace><mi>Im</mi><mfrac><mrow><mo>∇</mo><mi>ψ</mi></mrow><mi>ψ</mi></mfrac></mrow></math></td><td>The speed of a path follows from how the clock hand turns from place to place.</td><td data-chn="paths"></td></tr>
+    <tr><td><math><mrow><mi>ψ</mi><mo stretchy="false">(</mo><mi>t</mi><mo>+</mo><mi>d</mi><mi>t</mi><mo stretchy="false">)</mo><mo>≈</mo><msub><mi>U</mi><mrow><mi>V</mi><mo stretchy="false">/</mo><mn>2</mn></mrow></msub><mspace width="0.17em"></mspace><msub><mi>U</mi><mi>K</mi></msub><mspace width="0.17em"></mspace><msub><mi>U</mi><mrow><mi>V</mi><mo stretchy="false">/</mo><mn>2</mn></mrow></msub><mspace width="0.17em"></mspace><mi>ψ</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></math></td><td>One step in time: half a hill turn, a movement turn, half a hill turn.</td><td data-chn="steps"></td></tr>
+  </table>
+</section>
+
+<section class="page big" id="words" data-title="Word list">
+  <h2>Word list</h2>
+  <div class="words2">
+    <p><b>Absorbing layer:</b> the soft edge of the computer’s box, which swallows waves.</p>
+    <p><b>Alpha particle:</b> two protons and two neutrons stuck together.</p>
+    <p><b>Atom:</b> the smallest piece of an element: a tiny nucleus with electrons around it.</p>
+    <p><b>Attosecond (as):</b> 10<sup>−18</sup> seconds, a thousandth of a femtosecond.</p>
+    <p><b>Band:</b> many energy levels so close together that they act as one wide range.</p>
+    <p><b>Barrier:</b> a wall made of energy: a place where a particle would need more energy than it has.</p>
+    <p><b>Boson:</b> a kind of particle that likes company, such as a photon.</p>
+    <p><b>Current:</b> how much electric charge flows per second.</p>
+    <p><b>Density of states:</b> how much room there is for electrons at some place and energy.</p>
+    <p><b>Effective mass:</b> the mass an electron seems to have when it moves inside a crystal.</p>
+    <p><b>Electric field:</b> how strongly a place pulls or pushes at electric charges.</p>
+    <p><b>Electron:</b> a very light particle with negative charge.</p>
+    <p><b>Electronvolt (eV):</b> the energy an electron gains from one volt. 1 MeV is a million eV, 1 meV a thousandth of an eV.</p>
+    <p><b>Femtometer (fm):</b> 10<sup>−15</sup> meters, the size of a proton.</p>
+    <p><b>Femtosecond (fs):</b> 10<sup>−15</sup> seconds.</p>
+    <p><b>Fermi level:</b> the energy up to which the electrons in a metal fill all places.</p>
+    <p><b>Fermion:</b> a kind of particle that avoids its twins, such as an electron.</p>
+    <p><b>Fourier transform:</b> splitting a shape into pure waves.</p>
+    <p><b>Frequency:</b> how many times per second something swings.</p>
+    <p><b>Grid:</b> the points at which the computer stores the wave.</p>
+    <p><b>Half-life:</b> the time after which half of the nuclei have decayed.</p>
+    <p><b>Interference:</b> waves adding up or canceling where they meet.</p>
+    <p><b>Matrix:</b> a table of numbers with its own rule for multiplying.</p>
+    <p><b>Momentum:</b> mass times speed.</p>
+    <p><b>Nanometer (nm):</b> 10<sup>−9</sup> meters, a millionth of a millimeter.</p>
+    <p><b>Neutron:</b> a building block of the nucleus, without charge.</p>
+    <p><b>Nucleus:</b> the tiny, heavy center of an atom.</p>
+    <p><b>Phase:</b> the direction of the wave’s clock hand at some point.</p>
+    <p><b>Photon:</b> the smallest packet of light.</p>
+    <p><b>Picosecond (ps):</b> 10<sup>−12</sup> seconds, a thousand femtoseconds.</p>
+    <p><b>Planck’s constant (h):</b> a fixed number of nature. It sets the scale at which quantum effects show. ħ is h divided by 2π.</p>
+    <p><b>Potential (V):</b> the height of the ground at each place, measured as energy.</p>
+    <p><b>Proton:</b> a building block of the nucleus, with positive charge.</p>
+    <p><b>Quantum:</b> a smallest possible portion. Quantum physics is the physics of very small things.</p>
+    <p><b>Qubit:</b> a quantum bit. It can be a mix of 0 and 1.</p>
+    <p><b>Reflection:</b> bouncing back.</p>
+    <p><b>Resonance:</b> a strong answer to a push with just the right rhythm.</p>
+    <p><b>Transmission (T):</b> the chance of getting through.</p>
+    <p><b>Tunneling:</b> getting through a barrier without enough energy to climb it.</p>
+    <p><b>Voltage:</b> the electric push that drives a current.</p>
+    <p><b>Wave function (ψ):</b> the wave of a particle. Its square gives the chance of finding it.</p>
+    <p><b>Wavelength (λ):</b> the distance from one crest to the next.</p>
+    <p><b>Wave packet:</b> a short piece of wave: one particle in flight.</p>
+    <p><b>Work function:</b> the energy an electron needs to leave a metal.</p>
+  </div>
+</section>
+
+<section class="page big" id="more" data-title="What the lab leaves out, and where to read more">
+  <h2>What the lab leaves out</h2>
+  <p>Every simulation simplifies. These are the most important things that this one does not include:</p>
+  <ul class="plain">
+    <li>It follows one particle at a time, except in <b>Two electrons</b>.</li>
+    <li>Nothing moves close to the speed of light, and electrons have no spin. In <b>Two electrons</b> this means that both have the same spin.</li>
+    <li>The nucleus in <b>Alpha decay</b> has a lowered wall, so that you can watch it decay. The real half-lives come from the formula in <a data-ch="alpha"></a>.</li>
+    <li>Narrow resonances can sit about 0.01 eV beside their exact energy.</li>
+    <li>For <b>Microscope tip</b> there is no exact answer to compare with.</li>
+    <li><b>Attoclock</b> uses a simplified, flat atom. Its angles are not exactly those of real hydrogen.</li>
+  </ul>
+  <h2 style="margin-top:7mm">Where to read more</h2>
+  <p>The first group is easy to read. The others are research papers behind the lab and this booklet.</p>
+  <div class="sources">
+    <h3 style="font-size:11pt;margin:3mm 0 1.4mm">For everyone</h3>
+    <ul>
+      <li>The Nobel Prize in Physics 2025, press release. <a href="https://www.nobelprize.org/prizes/physics/2025/press-release/">nobelprize.org/prizes/physics/2025/press-release</a></li>
+      <li>Eugen Merzbacher, The early history of quantum tunneling, Physics Today. <a href="https://physicstoday.aip.org/features/the-early-history-of-quantum-tunneling">physicstoday.aip.org/features/the-early-history-of-quantum-tunneling</a></li>
+      <li>John Bahcall, How the Sun shines. <a href="https://arxiv.org/pdf/astro-ph/0009259">arxiv.org/pdf/astro-ph/0009259</a></li>
+      <li>A quantum corral of iron atoms on a copper surface, picture and explanation. <a href="https://web.mit.edu/i-m/gallery/image11.htm">web.mit.edu/i-m/gallery/image11.htm</a></li>
+      <li>Quantum tunneling is not instantaneous, physicists show, Scientific American. <a href="https://www.scientificamerican.com/article/quantum-tunneling-is-not-instantaneous-physicists-show/">scientificamerican.com</a></li>
+      <li>Scanning tunneling microscope, Wikipedia. <a href="https://en.wikipedia.org/wiki/Scanning_tunneling_microscope">en.wikipedia.org/wiki/Scanning_tunneling_microscope</a></li>
+    </ul>
+    <h3 style="font-size:11pt;margin:3mm 0 1.4mm">Research papers</h3>
+    <ul>
+      <li>Resonance (<a data-ch="resonance"></a>): L. L. Chang, L. Esaki and R. Tsu, Resonant tunneling in semiconductor double barriers, 1974. <a href="https://research.ibm.com/publications/resonant-tunneling-in-semiconductor-double-barriers">research.ibm.com</a></li>
+      <li>Time inside the wall (<a data-ch="time"></a>): R. Ramos and others, 2020. <a href="https://arxiv.org/abs/1907.13523">arxiv.org/abs/1907.13523</a></li>
+      <li>Attoclock (<a data-ch="atto"></a>): U. S. Sainadh and others, Attosecond angular streaking and tunnelling time in atomic hydrogen, 2019. <a href="https://arxiv.org/pdf/1707.05445">arxiv.org/pdf/1707.05445</a></li>
+      <li>Attoclock theory: L. Torlina and others, Interpreting attoclock measurements of tunnelling times, 2015. <a href="https://arxiv.org/pdf/1402.5620">arxiv.org/pdf/1402.5620</a></li>
+      <li>Two electrons (<a data-ch="twins"></a>): E. Bocquillon and others, Coherence and indistinguishability of single electrons emitted by independent sources, 2013. <a href="https://www.arxiv.org/pdf/1301.7093">arxiv.org/pdf/1301.7093</a></li>
+      <li>Quantum corral (<a data-ch="corral"></a>): G. A. Fiete and E. J. Heller, Theory of quantum corrals and quantum mirages, 2003. <a href="https://arxiv.org/pdf/cond-mat/0211607">arxiv.org/pdf/cond-mat/0211607</a></li>
+      <li>Quantum mirage (<a data-ch="corral"></a>): H. C. Manoharan, C. P. Lutz and D. M. Eigler, 2000. <a href="https://www.doi.org/10.1038/35000508">doi.org/10.1038/35000508</a></li>
+      <li>Soft edges (<a data-ch="edges"></a>): Y. Yu and B. D. Esry, An optimized absorbing potential for ultrafast, strong-field problems, 2018. <a href="https://arxiv.org/pdf/1710.04338">arxiv.org/pdf/1710.04338</a></li>
+      <li>Fast Fourier transforms on graphics cards (<a data-ch="steps"></a>): D. Tolmachev, VkFFT. <a href="https://github.com/DTolm/VkFFT">github.com/DTolm/VkFFT</a></li>
+    </ul>
+    <h3 style="font-size:11pt;margin:3mm 0 1.4mm">How this booklet was made</h3>
+    <p style="margin:0">The photographs are frames from the Quantum Tunneling Lab. The curves were calculated with the lab’s own theory code. Three drawings are sketches: the clock hands in <a data-ch="interference"></a>, the four ways in <a data-ch="twins"></a> and the step diagram in <a data-ch="steps"></a>. The numbers in the text that come from the lab’s exact theory were compared with that code automatically when the booklet was made.</p>
+  </div>
+</section>
+
+<script type="module">
+import { draw, facts } from './figures.js';
+
+const pages = [...document.querySelectorAll('.page')], report = [];
+await Promise.all([...document.images].map((i) => i.decode()));
+const slow = draw(document);
+
+// Chapter numbers and the references to them.
+const chapters = pages.filter((p) => p.classList.contains('ch')), number = {};
+chapters.forEach((p, i) => { p.dataset.n = number[p.id] = i + 1; p.querySelector('.n').textContent = i + 1; });
+for (const a of document.querySelectorAll('[data-ch]')) { a.href = '#' + a.dataset.ch; a.textContent = `${'cap' in a.dataset ? 'Chapter' : 'chapter'} ${number[a.dataset.ch] ?? report.push('unknown chapter ' + a.dataset.ch)}`; }
+for (const c of document.querySelectorAll('[data-chn]')) c.textContent = number[c.dataset.chn] ?? report.push('unknown chapter ' + c.dataset.chn);
+// Page numbers, running heads and the table of contents.
+const parts = ['What is an electron?', 'Through the wall', 'The experiments', 'Other ways to look at a wave', 'How the computer does it'];
+pages.forEach((p, i) => {
+  p.dataset.page = i + 1;
+  if (!i) return;
+  const part = parts.indexOf(p.dataset.part);
+  if (part >= 0) p.insertAdjacentHTML('afterbegin', `<div class="where"><span>Part ${part + 1}: ${parts[part]}</span><span>${p.dataset.cont ? 'continued: ' + p.dataset.cont : ''}</span></div>`);
+  p.insertAdjacentHTML('beforeend', `<div class="foot"><span>Through the Wall</span><b>${i + 1}</b></div>`);
+});
+const row = (p, n, title, theory) => `<a href="#${p.id}"><span>${n}</span><span>${title}<small>${theory}</small></span><span>${p.dataset.page}</span></a>`;
+document.getElementById('toc').innerHTML = parts.map((name, i) => `<div><h3>Part ${i + 1}: ${name}</h3>` + chapters.filter((p) => p.dataset.part === name).map((p) => row(p, p.dataset.n, p.querySelector('h2').textContent, p.dataset.short)).join('') + '</div>').join('')
+  + '<div><h3>At the end</h3>' + pages.filter((p) => p.dataset.title).map((p) => row(p, '', p.dataset.title, '')).join('') + '</div>';
+
+// Every number taken from theory must still be what the theory says.
+const known = facts();
+for (const e of document.querySelectorAll('[data-is]')) if (known[e.dataset.is] !== e.textContent) report.push(`number ${e.dataset.is}: text says "${e.textContent}", theory says "${known[e.dataset.is]}"`);
+// A number stays on the same line as its unit.
+const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+while (walk.nextNode()) if (!walk.currentNode.parentElement.closest('script, svg')) walk.currentNode.data = walk.currentNode.data.replace(/(\d|\.\d) (?=(eV|MeV|meV|nm|fm|fs|ps|V|%|volts?|times|billion|million|degrees|attoseconds|femtoseconds|picoseconds|nanometers?|kilometers)\b|%)/g, '$1\u00a0').replace(/\b([Cc]hapter) (?=\d)/g, '$1\u00a0');
+// Nothing may run into the box at the bottom or off the page.
+const mm = 96 / 25.4;
+for (const p of pages.slice(1)) {
+  const top = p.getBoundingClientRect(), limit = (p.querySelector('.lab') ?? p.querySelector('.foot')).getBoundingClientRect().top - top.top;
+  const low = Math.max(...[...p.children].filter((c) => !c.matches('.lab, .foot')).map((c) => c.getBoundingClientRect().bottom - top.top));
+  const wide = [...p.querySelectorAll('svg text, .formula .eq, math, img, table')].filter((c) => { const b = c.getBoundingClientRect(); return b.right > top.right - 15 * mm || b.left < top.left + 15 * mm; });
+  report.push(`page ${p.dataset.page} ${p.id}: ${((limit - low) / mm).toFixed(1)} mm free${limit - low < 1.5 * mm ? '  <-- TOO FULL' : ''}${wide.length ? `  <-- ${wide.length} too wide: ${wide.slice(0, 2).map((w) => w.textContent.slice(0, 30)).join(' | ')}` : ''}`);
+}
+window.report = report.join('\n') + `\nslow drawings: ${JSON.stringify(slow)}`;
+window.finished = true;
+</script>
+</body>
+</html>

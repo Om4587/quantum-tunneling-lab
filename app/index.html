@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="color-scheme" content="dark">
+<title>Quantum Tunneling Lab</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" data-space="simulate">
+  <header class="bar"></header>
+  <nav class="rail" aria-label="Experiments"></nav>
+  <main class="stage">
+    <canvas id="view" aria-label="Three-dimensional view of the electron wave"></canvas>
+    <div class="hud"></div>
+  </main>
+  <section class="dock" aria-label="Live analysis"></section>
+  <aside class="inspector" aria-label="Controls and results"></aside>
+  <section class="space" id="space" aria-label="Workspace"></section>
+  <footer class="status"></footer>
+</div>
+<div id="boot">
+  <svg viewBox="0 0 400 90" width="400" height="90" fill="none" aria-hidden="true">
+    <rect x="186" y="6" width="28" height="78" rx="3" class="wall"/>
+    <path class="wave" d="M4 45c10-34 20-34 30 0s20 34 30 0 20-34 30 0 20 34 30 0 20-34 30 0 18 30 30 4c6-14 12-20 20-12 6 5 10 12 14 8 6-6 10-14 18-8s12 14 20 6 12-14 20-6 12 14 20 6 12-14 20-6 12 14 20 6 12-14 20-6 12 12 20 6 12-10 20-5 10 7 14 5"/>
+  </svg>
+  <p>Preparing the graphics card</p>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

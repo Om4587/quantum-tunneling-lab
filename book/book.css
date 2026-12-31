@@ -1,0 +1,123 @@
+/* Through the Wall: A4 pages with a reading column and a margin for new words. */
+@page { size: 210mm 297mm; margin: 0; }
+:root {
+  --ink: #171b26; --soft: #4f586c; --faint: #6f788d; --line: #dfe3ec; --tint: #f3f5fa; --night: #0b0d13;
+  --through: #1c6dd0; --through-ink: #14559f; --back: #c4314f; --back-ink: #a3243f; --energy: #b87400; --energy-ink: #8a5700; --wall: #6a6fb0; --wall-ink: #474c8d;
+  --text: Cambria, Georgia, serif; --sans: "Segoe UI", Arial, sans-serif; --math: "Cambria Math", Cambria, serif;
+}
+* { box-sizing: border-box; }
+html { background: #cfd3dc; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font: 10.9pt/1.5 var(--text); color: var(--ink); hyphens: manual; font-variant-numeric: lining-nums; }
+p { margin: 0 0 2.5mm; }
+a { color: inherit; text-decoration: none; }
+b { font-weight: 700; }
+sup, sub { font-size: 0.72em; line-height: 0; }
+svg { display: block; overflow: visible; }
+svg text { font-family: var(--sans); }
+
+.page { position: relative; width: 210mm; height: 297mm; padding: 14mm 18mm 0; overflow: hidden; background: #fff; break-after: page; }
+.page:last-of-type { break-after: auto; }
+.where { display: flex; justify-content: space-between; font: 8pt/1 var(--sans); color: var(--faint); height: 9mm; }
+.foot { position: absolute; left: 18mm; right: 18mm; bottom: 8.5mm; display: flex; justify-content: space-between; font: 8pt/1 var(--sans); color: var(--faint); }
+.foot b { color: var(--ink); font-weight: 600; }
+
+/* ---- chapter opening */
+h1, h2, h3 { font-family: var(--sans); font-weight: 600; margin: 0; text-wrap: balance; }
+.head { display: grid; grid-template-columns: 17mm 1fr; align-items: start; margin-bottom: 4.5mm; }
+.head .n { font: 300 34pt/0.86 var(--sans); color: var(--through); letter-spacing: -0.04em; }
+.head h2 { font-size: 21pt; line-height: 1.14; letter-spacing: -0.012em; }
+.head .theory { grid-column: 2; margin-top: 1.6mm; font: 9pt/1.4 var(--sans); color: var(--soft); }
+.lead { font-size: 14pt; line-height: 1.38; margin: 0 0 5mm; max-width: 166mm; text-wrap: balance; }
+
+/* ---- reading column and margin */
+.cols { display: grid; grid-template-columns: 114mm 52mm; column-gap: 8mm; align-items: start; }
+.main h3 { font-size: 11.2pt; line-height: 1.3; margin: 4mm 0 1.2mm; }
+.main p { text-wrap: pretty; }
+aside { font: 8.7pt/1.42 var(--sans); color: var(--soft); }
+aside p { margin: 0 0 2.6mm; }
+aside b { color: var(--ink); font-weight: 600; }
+aside figure { margin: 0 0 4mm; }
+figure { margin: 1mm 0 4.5mm; }
+figure > svg { width: 100%; height: auto; }
+figure img { display: block; width: 100%; border-radius: 2.4mm; }
+figcaption { font: 8.7pt/1.42 var(--sans); color: var(--soft); margin-top: 1.8mm; text-wrap: pretty; }
+.main figure { margin: 2mm 0 4mm; }
+.row { display: grid; gap: 4mm; }
+.row.two { grid-template-columns: 1fr 1fr; }
+.row.three { grid-template-columns: 1fr 1fr 1fr; }
+.shot { position: relative; }
+.shot span { position: absolute; font: 600 8.4pt/1.25 var(--sans); color: #fff; background: rgba(6, 7, 11, 0.62); padding: 0.5mm 1.6mm 0.7mm; border-radius: 1mm; }
+
+/* ---- the formula, taken apart */
+.formula { background: var(--tint); border-radius: 2.4mm; padding: 4.2mm 6mm 4mm; margin: 2.5mm 0 4.5mm; }
+.formula .eq { display: flex; justify-content: center; align-items: flex-start; gap: 2.6mm; }
+.formula .part { display: grid; grid-template-rows: 11.5mm auto; justify-items: center; }
+.formula .tall .part { grid-template-rows: 16mm auto; }
+.formula .part > math, .formula .part > .m { align-self: center; font-size: 19pt; white-space: nowrap; }
+.formula .part > span:last-child { font: 8.3pt/1.32 var(--sans); color: var(--soft); text-align: center; max-width: 35mm; border-top: 0.35mm solid #b9c0d0; padding-top: 1.2mm; min-width: 9mm; text-wrap: balance; }
+.formula .part.op > span:last-child { display: none; }
+.formula .t > math, .formula .t > .m { color: var(--through-ink); } .formula .t > span:last-child { border-color: var(--through); }
+.formula .e > math, .formula .e > .m { color: var(--energy-ink); } .formula .e > span:last-child { border-color: var(--energy); }
+.formula .w > math, .formula .w > .m { color: var(--wall-ink); } .formula .w > span:last-child { border-color: var(--wall); }
+.formula .b > math, .formula .b > .m { color: var(--back-ink); } .formula .b > span:last-child { border-color: var(--back); }
+.formula .words { margin: 3.2mm auto 0; text-align: center; font-size: 10.9pt; line-height: 1.42; max-width: 150mm; text-wrap: balance; }
+math { font-family: var(--math); }
+.m { font-family: var(--math); }
+.m i { font-style: italic; }
+
+/* ---- what to try: a window into the lab */
+.lab { position: absolute; left: 18mm; right: 18mm; bottom: 15.5mm; background: var(--night); color: #dfe4f0; border-radius: 2.4mm; padding: 3.6mm 6mm 3.8mm; display: grid; grid-template-columns: 26mm 1fr; column-gap: 5mm; font: 9.3pt/1.46 var(--sans); }
+.lab > b { color: #6fb1ff; font-weight: 600; }
+.lab p { margin: 0; text-wrap: pretty; }
+.lab p b { color: #fff; font-weight: 600; }
+kbd { font: 600 8.6pt/1 var(--sans); color: #fff; border: 0.25mm solid #5a6480; border-radius: 1mm; padding: 0.3mm 1.6mm; }
+
+/* ---- cover */
+.cover { padding: 0; background: #05060a; color: #fff; }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cover .title { position: absolute; left: 20mm; top: 24mm; right: 20mm; }
+.cover h1 { font: 600 58pt/0.98 var(--sans); letter-spacing: -0.03em; }
+.cover .sub { font: 400 18pt/1.35 var(--sans); margin-top: 7mm; color: #cfe2ff; }
+.cover .note { position: absolute; left: 20mm; bottom: 15mm; width: 120mm; font: 10pt/1.5 var(--sans); color: #c3ccdf; }
+
+/* ---- contents */
+.toc { columns: 2; column-gap: 10mm; margin-top: 4mm; }
+.toc h3 { font-size: 11.5pt; color: var(--through-ink); margin: 0 0 1mm; break-after: avoid; }
+.toc div { margin-bottom: 5mm; }
+.toc a { display: grid; grid-template-columns: 6.5mm 1fr 8mm; column-gap: 1.5mm; align-items: baseline; padding: 1.05mm 0 1.15mm; border-bottom: 0.2mm solid var(--line); break-inside: avoid; }
+.toc a > :first-child { font: 9.4pt/1.3 var(--sans); color: var(--faint); }
+.toc a > :nth-child(2) { font-size: 11pt; line-height: 1.28; }
+.toc small { display: block; font: 8.3pt/1.35 var(--sans); color: var(--soft); }
+.toc a > :last-child { font: 600 9.4pt/1.3 var(--sans); text-align: right; }
+.key { display: flex; gap: 7mm; font: 9pt/1.4 var(--sans); margin-top: 1.5mm; }
+.key span::before { content: ""; display: inline-block; width: 4mm; height: 2.6mm; border-radius: 0.7mm; margin-right: 1.8mm; background: var(--c); }
+
+/* ---- lists at the front and the back */
+.steps { counter-reset: s; margin: 0 0 4mm; padding: 0; list-style: none; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 9mm 1fr; margin-bottom: 1.7mm; }
+.steps li::before { content: counter(s); font: 300 17pt/1 var(--sans); color: var(--through); }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm 9mm; }
+.facts p { margin: 0; }
+.facts b { font-family: var(--sans); font-weight: 600; font-size: 10.6pt; display: block; }
+.big h2 { font-size: 25pt; line-height: 1.12; letter-spacing: -0.018em; margin-bottom: 4mm; }
+table { border-collapse: collapse; width: 100%; }
+td, th { text-align: left; vertical-align: baseline; padding: 1.55mm 3mm 1.55mm 0; border-bottom: 0.2mm solid var(--line); }
+th { font: 600 8.7pt/1.3 var(--sans); color: var(--soft); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums lining-nums; }
+.time td:first-child { font: 600 10pt/1.4 var(--sans); color: var(--through-ink); width: 15mm; white-space: nowrap; }
+.time td:nth-child(2) { width: 58mm; font: 600 9.6pt/1.4 var(--sans); }
+.time td { font-size: 10.4pt; line-height: 1.4; padding-top: 1.32mm; padding-bottom: 1.32mm; }
+.time td:last-child { padding-right: 0; }
+.formulas td { padding-top: 1.8mm; padding-bottom: 1.8mm; vertical-align: middle; font-size: 10.4pt; line-height: 1.36; }
+.formulas td:first-child { width: 74mm; font-size: 13.5pt; white-space: nowrap; }
+.formulas td:last-child { font: 600 9.2pt/1 var(--sans); color: var(--faint); text-align: right; padding-right: 0; width: 12mm; }
+.words2 { columns: 2; column-gap: 9mm; font: 9.4pt/1.44 var(--sans); color: var(--soft); }
+.words2 p { margin: 0 0 2.3mm; break-inside: avoid; }
+.words2 b { color: var(--ink); font-weight: 600; }
+.sources { font: 8.8pt/1.45 var(--sans); }
+.sources li { margin-bottom: 1.35mm; }
+.sources ul { margin: 0 0 3mm; padding-left: 4.5mm; }
+.sources a { color: var(--through-ink); }
+.plain { margin: 0 0 3mm; padding-left: 5mm; }
+.plain li { margin-bottom: 1.3mm; }
+.tight p { margin-bottom: 2.1mm; }
